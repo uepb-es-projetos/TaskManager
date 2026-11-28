@@ -1447,15 +1447,124 @@ const MASTER_CSS = `
     color: var(--uepb-black);
   }
 
+  .print-cell-text {
+    display: none;
+  }
+
   @media print {
-    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .noprint, .inst-topbar, .context-bar, .table-toolbar, .project-action-cell { display: none !important; }
-    .app-container { max-width: 100%; padding: 0; }
-    .team-header-panel, .matrix-section, .table-section, .scales-panel {
-      border: 1px solid #999;
-      box-shadow: none;
-      margin-bottom: 14px;
-      padding: 10px;
+    body {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      background: #FFFFFF !important;
+      color: #0F172A !important;
+      font-size: 10pt !important;
+    }
+
+    .noprint,
+    .inst-topbar,
+    .context-bar,
+    .project-action-cell,
+    .screen-only,
+    .save-feedback-banner,
+    .table-actions-group,
+    .btn-row-action-delete,
+    .scales-panel {
+      display: none !important;
+    }
+
+    .table-toolbar {
+      display: block !important;
+      margin-bottom: 8px !important;
+    }
+
+    .print-cell-text {
+      display: block !important;
+      font-size: 8.5pt !important;
+      line-height: 1.35 !important;
+      color: #0F172A !important;
+      white-space: pre-wrap !important;
+      word-break: break-word !important;
+    }
+
+    .table-responsive-box {
+      overflow: visible !important;
+      border: 1px solid #CBD5E1 !important;
+      border-radius: 0 !important;
+    }
+
+    table.data-grid-table {
+      width: 100% !important;
+      table-layout: fixed !important;
+      border-collapse: collapse !important;
+      page-break-inside: auto;
+    }
+
+    table.data-grid-table tr {
+      page-break-inside: avoid !important;
+    }
+
+    table.data-grid-table th,
+    table.data-grid-table td {
+      min-width: 0 !important;
+      padding: 6px 8px !important;
+      border: 1px solid #CBD5E1 !important;
+      background: #FFFFFF !important;
+      font-size: 8.5pt !important;
+      vertical-align: top !important;
+    }
+
+    table.data-grid-table th {
+      background-color: #F8FAFC !important;
+      color: #0F172A !important;
+      font-size: 7.5pt !important;
+      font-weight: 700 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.04em !important;
+    }
+
+    table.data-grid-table th:nth-child(1),
+    table.data-grid-table td:nth-child(1) { width: 4% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table th:nth-child(2),
+    table.data-grid-table td:nth-child(2) { width: 22% !important; }
+    table.data-grid-table th:nth-child(3),
+    table.data-grid-table td:nth-child(3) { width: 22% !important; }
+    table.data-grid-table th:nth-child(4),
+    table.data-grid-table td:nth-child(4) { width: 8% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table th:nth-child(5),
+    table.data-grid-table td:nth-child(5) { width: 8% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table th:nth-child(6),
+    table.data-grid-table td:nth-child(6) { width: 7% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table th:nth-child(7),
+    table.data-grid-table td:nth-child(7) { width: 20% !important; }
+    table.data-grid-table th:nth-child(8),
+    table.data-grid-table td:nth-child(8) { width: 9% !important; vertical-align: middle !important; }
+    table.data-grid-table th:nth-child(9),
+    table.data-grid-table td:nth-child(9) { display: none !important; }
+
+    .risk-badge-level {
+      display: inline-block !important;
+      padding: 2px 6px !important;
+      font-size: 7.5pt !important;
+      font-weight: 700 !important;
+      border-radius: 3px !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    .app-container {
+      max-width: 100% !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    .team-header-panel,
+    .matrix-section,
+    .table-section {
+      border: 1px solid #CBD5E1 !important;
+      box-shadow: none !important;
+      margin-bottom: 14px !important;
+      padding: 10px !important;
+      page-break-inside: avoid;
     }
   }
 
@@ -2105,7 +2214,7 @@ function renderTeamView(teamKey, container) {
   html += '      <button id="btn-save-team" class="btn-action-dark" title="Salvar alterações">Salvar Alterações</button>';
   html += '      <button id="btn-add-row" class="btn-action-primary">+ Adicionar Risco</button>';
   html += '      <button id="btn-reset-team" class="btn-action-neutral" title="Recarrega os dados">Recarregar</button>';
-  html += '      <button onclick="window.print()" class="btn-action-neutral">Imprimir / PDF</button>';
+  html += '      <button onclick="syncPrintCells(); window.print();" class="btn-action-neutral">Imprimir / PDF</button>';
   html += '    </div>';
   html += '  </div>';
   html += '  <div id="save-feedback" class="save-feedback-banner" style="display:none;"></div>';
@@ -2200,15 +2309,35 @@ function renderRiskRowHtml(r) {
 
   let html = '';
   html += '<tr id="row-' + r.code + '" data-code="' + r.code + '" data-issue="' + (r.issueNumber || '') + '" data-url="' + (r.issueUrl || '') + '" data-custom="' + (r.isCustom ? 'true' : 'false') + '" data-created="' + (r.createdAt || '') + '">';
-  html += '  <td style="text-align: center;"><strong>' + r.code + '</strong></td>';
-  html += '  <td><textarea class="field-input-box" data-code="' + r.code + '" data-field="risco" rows="2" placeholder="Descreva o risco...">' + escapeHtml(r.risco) + '</textarea></td>';
-  html += '  <td><textarea class="field-input-box" data-code="' + r.code + '" data-field="causaConsequencia" rows="2" placeholder="Causa raiz e consequência...">' + escapeHtml(r.causaConsequencia) + '</textarea></td>';
-  html += '  <td><select class="field-select-box select-prob" data-code="' + r.code + '">' + probOptions + '</select></td>';
-  html += '  <td><select class="field-select-box select-imp" data-code="' + r.code + '">' + impOptions + '</select></td>';
-  html += '  <td style="text-align: center;"><span class="risk-badge-level ' + levelClass + '" id="badge-' + r.code + '">' + (r.nivel || '-') + '</span></td>';
-  html += '  <td><textarea class="field-input-box" data-code="' + r.code + '" data-field="resposta" rows="2" placeholder="Ação planejada para mitigar...">' + escapeHtml(r.resposta) + '</textarea></td>';
-  html += '  <td><input type="text" class="field-input-box" data-code="' + r.code + '" data-field="responsavel" value="' + escapeHtml(r.responsavel) + '" placeholder="Responsável..."></td>';
-  html += '  <td class="noprint" style="text-align: center; white-space: nowrap;">';
+  html += '  <td style="text-align: center; vertical-align: middle;"><strong>' + r.code + '</strong></td>';
+  html += '  <td>';
+  html += '    <div class="print-cell-text" data-print-field="risco">' + escapeHtml(r.risco || '-') + '</div>';
+  html += '    <textarea class="field-input-box screen-only" data-code="' + r.code + '" data-field="risco" rows="2" placeholder="Descreva o risco...">' + escapeHtml(r.risco) + '</textarea>';
+  html += '  </td>';
+  html += '  <td>';
+  html += '    <div class="print-cell-text" data-print-field="causaConsequencia">' + escapeHtml(r.causaConsequencia || '-') + '</div>';
+  html += '    <textarea class="field-input-box screen-only" data-code="' + r.code + '" data-field="causaConsequencia" rows="2" placeholder="Causa raiz e consequência...">' + escapeHtml(r.causaConsequencia) + '</textarea>';
+  html += '  </td>';
+  html += '  <td style="text-align: center; vertical-align: middle;">';
+  html += '    <div class="print-cell-text" data-print-field="probabilidade"><strong>' + escapeHtml(r.probabilidade || '-') + '</strong></div>';
+  html += '    <select class="field-select-box select-prob screen-only" data-code="' + r.code + '">' + probOptions + '</select>';
+  html += '  </td>';
+  html += '  <td style="text-align: center; vertical-align: middle;">';
+  html += '    <div class="print-cell-text" data-print-field="impacto"><strong>' + escapeHtml(r.impacto || '-') + '</strong></div>';
+  html += '    <select class="field-select-box select-imp screen-only" data-code="' + r.code + '">' + impOptions + '</select>';
+  html += '  </td>';
+  html += '  <td style="text-align: center; vertical-align: middle;">';
+  html += '    <span class="risk-badge-level ' + levelClass + '" id="badge-' + r.code + '">' + (r.nivel || '-') + '</span>';
+  html += '  </td>';
+  html += '  <td>';
+  html += '    <div class="print-cell-text" data-print-field="resposta">' + escapeHtml(r.resposta || '-') + '</div>';
+  html += '    <textarea class="field-input-box screen-only" data-code="' + r.code + '" data-field="resposta" rows="2" placeholder="Ação planejada para mitigar...">' + escapeHtml(r.resposta) + '</textarea>';
+  html += '  </td>';
+  html += '  <td style="vertical-align: middle;">';
+  html += '    <div class="print-cell-text" data-print-field="responsavel">' + escapeHtml(r.responsavel || '-') + '</div>';
+  html += '    <input type="text" class="field-input-box screen-only" data-code="' + r.code + '" data-field="responsavel" value="' + escapeHtml(r.responsavel) + '" placeholder="Responsável...">';
+  html += '  </td>';
+  html += '  <td class="noprint" style="text-align: center; white-space: nowrap; vertical-align: middle;">';
   html += '    <button type="button" class="btn-row-action-delete" data-code="' + r.code + '" data-issue="' + (r.issueNumber || '') + '" data-url="' + (r.issueUrl || '') + '" title="Excluir risco">Excluir</button>';
   html += '  </td>';
   html += '</tr>';
@@ -2499,6 +2628,34 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
 }
+
+function syncPrintCells() {
+  const rows = document.querySelectorAll("#risks-tbody tr[data-code]");
+  rows.forEach(function(row) {
+    const riscoInput = row.querySelector('[data-field="risco"]');
+    const causaInput = row.querySelector('[data-field="causaConsequencia"]');
+    const probSelect = row.querySelector('.select-prob');
+    const impSelect = row.querySelector('.select-imp');
+    const respInput = row.querySelector('[data-field="resposta"]');
+    const responsavelInput = row.querySelector('[data-field="responsavel"]');
+
+    const pRisco = row.querySelector('[data-print-field="risco"]');
+    const pCausa = row.querySelector('[data-print-field="causaConsequencia"]');
+    const pProb = row.querySelector('[data-print-field="probabilidade"]');
+    const pImp = row.querySelector('[data-print-field="impacto"]');
+    const pResp = row.querySelector('[data-print-field="resposta"]');
+    const pResponsavel = row.querySelector('[data-print-field="responsavel"]');
+
+    if (pRisco && riscoInput) pRisco.textContent = riscoInput.value || '-';
+    if (pCausa && causaInput) pCausa.textContent = causaInput.value || '-';
+    if (pProb && probSelect) pProb.innerHTML = '<strong>' + (probSelect.value || '-') + '</strong>';
+    if (pImp && impSelect) pImp.innerHTML = '<strong>' + (impSelect.value || '-') + '</strong>';
+    if (pResp && respInput) pResp.textContent = respInput.value || '-';
+    if (pResponsavel && responsavelInput) pResponsavel.textContent = responsavelInput.value || '-';
+  });
+}
+
+window.addEventListener("beforeprint", syncPrintCells);
 
 window.addEventListener("DOMContentLoaded", function() {
   fetchIssues(false);
