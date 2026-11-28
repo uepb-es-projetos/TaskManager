@@ -464,24 +464,6 @@ const MASTER_CSS = `
     letter-spacing: 0.02em;
   }
 
-  .switch-turma-btn {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--text-secondary);
-    text-decoration: none;
-    padding: 5px 10px;
-    border: 1px solid var(--border-medium);
-    border-radius: 4px;
-    background-color: #FFFFFF;
-    transition: all 0.15s ease;
-  }
-
-  .switch-turma-btn:hover {
-    color: var(--uepb-red);
-    border-color: var(--uepb-red);
-    background-color: var(--uepb-red-subtle);
-  }
-
   .btn-refresh-data {
     font-size: 12px;
     font-weight: 600;
@@ -1498,7 +1480,6 @@ ${MASTER_CSS}
     </div>
     <div class="header-actions noprint">
       <span class="turma-badge-pill">${badgeLabel}</span>
-      <a href="${isManha ? 'https://uepb-es-projetos.github.io/TaskManager/' : 'https://uepb-es-projetos.github.io/TaskManager-Manha/'}" class="switch-turma-btn">${isManha ? 'Ir para Turma da Noite' : 'Ir para Turma da Manhã'}</a>
       <button id="btn-refresh" class="btn-refresh-data" onclick="fetchIssues(true)">Atualizar Dados</button>
       <button id="btn-new-risk-header" class="btn-header-add" style="display:none;">+ Adicionar Risco</button>
     </div>
@@ -2505,11 +2486,26 @@ window.addEventListener("DOMContentLoaded", function() {
 </html>`;
 }
 
-// Generate files
-const htmlManha = generateHtml('manha');
-const htmlNoite = generateHtml('noite');
+// Determine target turma
+const args = process.argv.slice(2);
+let targetTurma = args[0];
 
-fs.writeFileSync('index_manha.html', htmlManha, 'utf8');
-fs.writeFileSync('index_noite.html', htmlNoite, 'utf8');
+if (!targetTurma) {
+  try {
+    const { execSync } = require('child_process');
+    const branch = execSync('git branch --show-current').toString().trim();
+    targetTurma = (branch === 'turma-manha') ? 'manha' : 'noite';
+  } catch (e) {
+    targetTurma = 'noite';
+  }
+}
 
-console.log('Successfully generated index_manha.html (' + htmlManha.length + ' bytes) and index_noite.html (' + htmlNoite.length + ' bytes)!');
+if (targetTurma === 'manha') {
+  const htmlManha = generateHtml('manha');
+  fs.writeFileSync('index.html', htmlManha, 'utf8');
+  console.log('Successfully generated index.html for Turma da Manhã (' + htmlManha.length + ' bytes)!');
+} else {
+  const htmlNoite = generateHtml('noite');
+  fs.writeFileSync('index.html', htmlNoite, 'utf8');
+  console.log('Successfully generated index.html for Turma da Noite (' + htmlNoite.length + ' bytes)!');
+}
