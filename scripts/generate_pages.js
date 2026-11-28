@@ -1194,6 +1194,16 @@ const MASTER_CSS = `
     text-align: left;
   }
 
+  .col-id { width: 50px; text-align: center; }
+  .col-risco { min-width: 180px; }
+  .col-causa { min-width: 180px; }
+  .col-prob { width: 110px; text-align: center; }
+  .col-imp { width: 120px; text-align: center; }
+  .col-nivel { width: 85px; text-align: center; }
+  .col-resposta { min-width: 180px; }
+  .col-resp { width: 130px; }
+  .col-acoes { width: 75px; text-align: center; }
+
   table.data-grid-table td {
     padding: 8px 10px;
     border-bottom: 1px solid var(--border-subtle);
@@ -1457,7 +1467,7 @@ const MASTER_CSS = `
       print-color-adjust: exact !important;
       background: #FFFFFF !important;
       color: #0F172A !important;
-      font-size: 10pt !important;
+      font-size: 9pt !important;
     }
 
     .noprint,
@@ -1468,35 +1478,35 @@ const MASTER_CSS = `
     .save-feedback-banner,
     .table-actions-group,
     .btn-row-action-delete,
-    .scales-panel {
+    .scales-panel,
+    .col-acoes {
       display: none !important;
+    }
+
+    .table-section {
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      margin-bottom: 14px !important;
     }
 
     .table-toolbar {
       display: block !important;
-      margin-bottom: 8px !important;
-    }
-
-    .print-cell-text {
-      display: block !important;
-      font-size: 8pt !important;
-      line-height: 1.35 !important;
-      color: #0F172A !important;
-      white-space: pre-wrap !important;
-      overflow-wrap: break-word !important;
-      word-break: normal !important;
+      margin-bottom: 6px !important;
     }
 
     .table-responsive-box {
       overflow: visible !important;
       border: none !important;
       border-radius: 0 !important;
+      width: 100% !important;
     }
 
     table.data-grid-table {
       width: 100% !important;
-      table-layout: auto !important;
+      table-layout: fixed !important;
       border-collapse: collapse !important;
+      margin: 0 !important;
       page-break-inside: auto;
     }
 
@@ -1506,93 +1516,89 @@ const MASTER_CSS = `
 
     table.data-grid-table th,
     table.data-grid-table td {
-      min-width: 0 !important;
-      padding: 6px 8px !important;
       border: 1px solid #CBD5E1 !important;
       background: #FFFFFF !important;
-      font-size: 8pt !important;
+      padding: 5px 6px !important;
       vertical-align: top !important;
       box-sizing: border-box !important;
+      min-width: 0 !important;
     }
 
     table.data-grid-table th {
       background-color: #F8FAFC !important;
       color: #0F172A !important;
-      font-size: 7.5pt !important;
+      font-size: 7pt !important;
       font-weight: 700 !important;
       text-transform: uppercase !important;
-      letter-spacing: 0.02em !important;
+      letter-spacing: 0 !important;
+      line-height: 1.2 !important;
       text-align: left !important;
     }
 
-    /* Colunas estreitas com texto curto: ajustam ao conteúdo sem encavalar */
-    table.data-grid-table th:nth-child(1),
-    table.data-grid-table td:nth-child(1) {
-      width: 1% !important;
-      white-space: nowrap !important;
+    .col-id, table.data-grid-table td:nth-child(1) {
+      width: 4% !important;
       text-align: center !important;
       vertical-align: middle !important;
     }
 
-    table.data-grid-table th:nth-child(4),
-    table.data-grid-table td:nth-child(4) {
-      width: 1% !important;
-      white-space: nowrap !important;
+    .col-risco, table.data-grid-table td:nth-child(2) {
+      width: 21% !important;
+    }
+
+    .col-causa, table.data-grid-table td:nth-child(3) {
+      width: 21% !important;
+    }
+
+    .col-prob, table.data-grid-table td:nth-child(4) {
+      width: 11% !important;
+      font-size: 6.5pt !important;
       text-align: center !important;
       vertical-align: middle !important;
     }
 
-    table.data-grid-table th:nth-child(5),
-    table.data-grid-table td:nth-child(5) {
-      width: 1% !important;
-      white-space: nowrap !important;
+    .col-imp, table.data-grid-table td:nth-child(5) {
+      width: 9% !important;
       text-align: center !important;
       vertical-align: middle !important;
     }
 
-    table.data-grid-table th:nth-child(6),
-    table.data-grid-table td:nth-child(6) {
-      width: 1% !important;
-      white-space: nowrap !important;
+    .col-nivel, table.data-grid-table td:nth-child(6) {
+      width: 7% !important;
       text-align: center !important;
       vertical-align: middle !important;
     }
 
-    /* Colunas de texto descritivo: distribuem espaço sem truncar palavras */
-    table.data-grid-table th:nth-child(2),
-    table.data-grid-table td:nth-child(2) {
-      width: 25% !important;
+    .col-resposta, table.data-grid-table td:nth-child(7) {
+      width: 15% !important;
     }
 
-    table.data-grid-table th:nth-child(3),
-    table.data-grid-table td:nth-child(3) {
-      width: 25% !important;
-    }
-
-    table.data-grid-table th:nth-child(7),
-    table.data-grid-table td:nth-child(7) {
-      width: 25% !important;
-    }
-
-    table.data-grid-table th:nth-child(8),
-    table.data-grid-table td:nth-child(8) {
-      width: 16% !important;
+    .col-resp, table.data-grid-table td:nth-child(8) {
+      width: 12% !important;
       vertical-align: middle !important;
     }
 
-    table.data-grid-table th:nth-child(9),
-    table.data-grid-table td:nth-child(9) {
+    .col-acoes, table.data-grid-table td:nth-child(9) {
       display: none !important;
     }
 
     .risk-badge-level {
       display: inline-block !important;
-      padding: 2px 6px !important;
-      font-size: 7.5pt !important;
+      padding: 2px 5px !important;
+      font-size: 7pt !important;
       font-weight: 700 !important;
       border-radius: 3px !important;
       -webkit-print-color-adjust: exact !important;
       print-color-adjust: exact !important;
+    }
+
+    .print-cell-text {
+      display: block !important;
+      font-size: 8pt !important;
+      line-height: 1.3 !important;
+      color: #0F172A !important;
+      white-space: normal !important;
+      word-break: normal !important;
+      overflow-wrap: normal !important;
     }
 
     .app-container {
@@ -1602,8 +1608,7 @@ const MASTER_CSS = `
     }
 
     .team-header-panel,
-    .matrix-section,
-    .table-section {
+    .matrix-section {
       border: 1px solid #CBD5E1 !important;
       box-shadow: none !important;
       margin-bottom: 14px !important;
@@ -2267,15 +2272,15 @@ function renderTeamView(teamKey, container) {
   html += '    <table class="data-grid-table" id="risks-table">';
   html += '      <thead>';
   html += '        <tr>';
-  html += '          <th style="width: 50px; text-align: center;">ID</th>';
-  html += '          <th style="min-width: 200px;">Risco Identificado</th>';
-  html += '          <th style="min-width: 200px;">Causa e Consequência</th>';
-  html += '          <th style="width: 110px;">Probabilidade</th>';
-  html += '          <th style="width: 130px;">Impacto</th>';
-  html += '          <th style="width: 85px; text-align: center;">Nível</th>';
-  html += '          <th style="min-width: 200px;">Plano de Ação (Mitigação)</th>';
-  html += '          <th style="width: 130px;">Responsável</th>';
-  html += '          <th style="width: 75px; text-align: center;" class="noprint">Ações</th>';
+  html += '          <th class="col-id">ID</th>';
+  html += '          <th class="col-risco">Risco Identificado</th>';
+  html += '          <th class="col-causa">Causa e Consequência</th>';
+  html += '          <th class="col-prob">Probabilidade</th>';
+  html += '          <th class="col-imp">Impacto</th>';
+  html += '          <th class="col-nivel">Nível</th>';
+  html += '          <th class="col-resposta">Plano de Ação (Mitigação)</th>';
+  html += '          <th class="col-resp">Responsável</th>';
+  html += '          <th class="col-acoes noprint">Ações</th>';
   html += '        </tr>';
   html += '      </thead>';
   html += '      <tbody id="risks-tbody">';
