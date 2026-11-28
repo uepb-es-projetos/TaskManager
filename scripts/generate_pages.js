@@ -332,6 +332,14 @@ const MASTER_CSS = `
     --risk-high-border: #FECDD3;
     --risk-high-text: #991B1B;
     --risk-high-dot: #EF4444;
+
+    /* Grade 5x5 da Matriz: cores escuras e contrastantes */
+    --matrix-low-bg: #86EFAC;
+    --matrix-low-border: #4ADE80;
+    --matrix-med-bg: #FDE047;
+    --matrix-med-border: #EAB308;
+    --matrix-high-bg: #F87171;
+    --matrix-high-border: #EF4444;
   }
 
   *, *::before, *::after {
@@ -986,18 +994,18 @@ const MASTER_CSS = `
   }
 
   .matrix-cell.cell-baixa {
-    background-color: var(--risk-low-bg) !important;
-    border: 1px solid var(--risk-low-border) !important;
+    background-color: var(--matrix-low-bg) !important;
+    border: 1px solid var(--matrix-low-border) !important;
   }
 
   .matrix-cell.cell-media {
-    background-color: var(--risk-med-bg) !important;
-    border: 1px solid var(--risk-med-border) !important;
+    background-color: var(--matrix-med-bg) !important;
+    border: 1px solid var(--matrix-med-border) !important;
   }
 
   .matrix-cell.cell-alta {
-    background-color: var(--risk-high-bg) !important;
-    border: 1px solid var(--risk-high-border) !important;
+    background-color: var(--matrix-high-bg) !important;
+    border: 1px solid var(--matrix-high-border) !important;
   }
 
   .cell-chips-holder {
@@ -1408,6 +1416,7 @@ const MASTER_CSS = `
   }
 
   @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .noprint, .inst-topbar, .context-bar, .table-toolbar, .project-action-cell { display: none !important; }
     .app-container { max-width: 100%; padding: 0; }
     .team-header-panel, .matrix-section, .table-section, .scales-panel {
