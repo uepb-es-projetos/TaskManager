@@ -1,12 +1,5 @@
 const fs = require('fs');
 
-// Read the current index.html as base
-const baseHtml = fs.readFileSync('index.html', 'utf8');
-
-// Extract CSS (lines inside <style>...</style>)
-const styleMatch = baseHtml.match(/<style>([\s\S]*?)<\/style>/);
-const cssContent = styleMatch ? styleMatch[1] : '';
-
 // Definition of TEAMS for Turma da Manhã
 const TEAMS_MANHA = {
   E1: {
@@ -296,81 +289,641 @@ const EXAMPLES_NOITE = {
   ]
 };
 
-const modernMatrixAndHeaderCss = `
-  /* =========================================================
-     CABECALHO INSTITUCIONAL LIMPO (SEM FAIXA AZUL)
-     ========================================================= */
+const MASTER_CSS = `
+  /* ==========================================================================
+     SISTEMA DE DESIGN ACADÊMICO - LABORATÓRIO DE ENGENHARIA DE SOFTWARE (UEPB)
+     Design contemporâneo, limpo, de alta legibilidade e sem clichês de IA
+     ========================================================================== */
+
+  :root {
+    --bg-page: #f8fafc;
+    --bg-surface: #ffffff;
+    --border-subtle: #e2e8f0;
+    --border-hover: #cbd5e1;
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --brand-navy: #0f172a;
+    --brand-blue: #2563eb;
+    --brand-blue-hover: #1d4ed8;
+    --brand-blue-subtle: #eff6ff;
+
+    /* Cores de Risco Profissionais (Radix / Tailwind) */
+    --baixo-bg: #f0fdf4;
+    --baixo-border: #bbf7d0;
+    --baixo-text: #166534;
+    --baixo-dot: #22c55e;
+
+    --medio-bg: #fefce8;
+    --medio-border: #fef08a;
+    --medio-text: #854d0e;
+    --medio-dot: #eab308;
+
+    --alto-bg: #fff1f2;
+    --alto-border: #fecdd3;
+    --alto-text: #9f1239;
+    --alto-dot: #f43f5e;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .site-wrapper {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+  }
+
+  /* ==========================================================================
+     CABECALHO INSTITUCIONAL
+     ========================================================================== */
   header.institutional-header {
     background-color: var(--bg-surface);
-    border: 1px solid #d0d7de !important;
-    border-top: 1px solid #d0d7de !important;
-    border-radius: 8px !important;
-    padding: 20px 24px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 24px 28px;
     margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
   }
 
   .inst-top-bar {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     align-items: center;
-    gap: 8px;
-    margin-bottom: 6px;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+
+  .inst-univ {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
   }
 
   .inst-semester {
-    font-size: 11.5px;
+    font-size: 11px;
     font-weight: 700;
-    color: #495057;
-    background-color: #f1f3f5;
-    padding: 4px 10px;
-    border-radius: 4px;
-    border: 1px solid #ced4da;
     text-transform: uppercase;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    background-color: #f1f5f9;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
   }
 
-  /* =========================================================
-     MATRIZ DE PROBABILIDADE X IMPACTO (5x5) AMPLA E MODERNA
-     ========================================================= */
-  .matrix-wrapper {
-    background-color: var(--bg-surface);
-    border: 1px solid #ced4da;
+  .inst-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 6px;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+  }
+
+  .inst-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin: 0 0 18px;
+    line-height: 1.5;
+  }
+
+  .nav-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .nav-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
     border-radius: 8px;
-    padding: 22px 24px 28px;
-    margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface);
+    color: var(--text-secondary);
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    line-height: 1.4;
   }
 
+  .nav-btn:hover {
+    background-color: #f8fafc;
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+    transform: translateY(-1px);
+  }
+
+  .nav-btn-primary {
+    background-color: var(--brand-navy);
+    border-color: var(--brand-navy);
+    color: #ffffff;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  }
+
+  .nav-btn-primary:hover {
+    background-color: #1e293b;
+    border-color: #1e293b;
+    color: #ffffff;
+  }
+
+  /* ==========================================================================
+     ALERTAS E FEEDBACKS
+     ========================================================================== */
+  .status-message {
+    background-color: var(--brand-blue-subtle);
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid var(--brand-blue);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 13.5px;
+    color: #1e40af;
+    font-weight: 500;
+  }
+
+  .save-feedback-banner {
+    background-color: var(--baixo-bg);
+    border: 1px solid var(--baixo-border);
+    border-left: 4px solid var(--baixo-dot);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    font-size: 13.5px;
+    color: var(--baixo-text);
+    font-weight: 600;
+  }
+
+  /* ==========================================================================
+     PAINEIS E CARDS DE SEÇÃO
+     ========================================================================== */
+  .home-panel, .team-banner, .matrix-wrapper, .table-panel, .example-ref-panel, .scales-section {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .panel-header-block {
+    margin-bottom: 18px;
+  }
+
+  .panel-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+  }
+
+  .panel-desc {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .count-tag {
+    display: inline-flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background-color: #f1f5f9;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    border: 1px solid var(--border-subtle);
+  }
+
+  /* ==========================================================================
+     GRID DE PROJETOS (TELA INICIAL)
+     ========================================================================== */
+  .projects-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+    margin-top: 8px;
+  }
+
+  .project-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .project-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.03);
+  }
+
+  .project-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .team-code-tag {
+    font-size: 11px;
+    font-weight: 800;
+    color: #ffffff;
+    background-color: var(--brand-navy);
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.05em;
+    display: inline-block;
+  }
+
+  .project-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+
+  .project-card-scope {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+    margin: 0 0 14px;
+  }
+
+  .project-card-po-box {
+    background-color: #f8fafc;
+    border: 1px solid #f1f5f9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+  }
+
+  .po-label {
+    font-weight: 700;
+    color: var(--brand-navy);
+    margin-right: 4px;
+  }
+
+  .project-card-links-box {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+
+  .card-shortcut-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background-color: #f1f5f9;
+    border: 1px solid var(--border-subtle);
+    padding: 3px 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+
+  .card-shortcut-link:hover {
+    background-color: #e2e8f0;
+    color: var(--brand-navy);
+    border-color: var(--border-hover);
+  }
+
+  .project-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .project-card-actions {
+    display: flex;
+  }
+
+  .btn-open-matrix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    padding: 9px 14px;
+    background-color: var(--brand-blue-subtle);
+    color: var(--brand-blue);
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+
+  .btn-open-matrix:hover {
+    background-color: var(--brand-blue);
+    color: #ffffff;
+    border-color: var(--brand-blue);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+  }
+
+  /* ==========================================================================
+     BANNER DA EQUIPE (TELA DO PROJETO)
+     ========================================================================== */
+  .team-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .team-banner-left {
+    flex: 1;
+    min-width: 300px;
+  }
+
+  .breadcrumb-nav {
+    margin-bottom: 12px;
+  }
+
+  .breadcrumb-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background-color: #f1f5f9;
+    border: 1px solid var(--border-subtle);
+    transition: all 0.15s ease;
+  }
+
+  .breadcrumb-back-link:hover {
+    color: var(--brand-navy);
+    background-color: #e2e8f0;
+    border-color: var(--border-hover);
+    transform: translateX(-2px);
+  }
+
+  .team-banner-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: -0.02em;
+  }
+
+  .team-banner-desc {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+    margin: 0 0 14px;
+  }
+
+  .team-members-box {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .member-row strong {
+    color: var(--brand-navy);
+  }
+
+  .team-external-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .ext-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--brand-blue);
+    background-color: #ffffff;
+    border: 1px solid #bfdbfe;
+    padding: 5px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+
+  .ext-link-btn:hover {
+    background-color: var(--brand-blue);
+    color: #ffffff;
+    border-color: var(--brand-blue);
+  }
+
+  .team-banner-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+  }
+
+  .btn-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface);
+    color: var(--text-secondary);
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .btn-action:hover {
+    background-color: #f8fafc;
+    border-color: var(--border-hover);
+    transform: translateY(-1px);
+  }
+
+  .btn-action-primary {
+    background-color: var(--brand-navy);
+    border-color: var(--brand-navy);
+    color: #ffffff;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+  }
+
+  .btn-action-primary:hover {
+    background-color: #1e293b;
+    border-color: #1e293b;
+    color: #ffffff;
+  }
+
+  .btn-action-save {
+    background-color: #16a34a;
+    border-color: #16a34a;
+    color: #ffffff;
+    box-shadow: 0 1px 3px rgba(22, 163, 74, 0.2);
+  }
+
+  .btn-action-save:hover {
+    background-color: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+  }
+
+  .btn-action-add {
+    background-color: var(--brand-blue-subtle);
+    border-color: #bfdbfe;
+    color: var(--brand-blue);
+  }
+
+  .btn-action-add:hover {
+    background-color: #dbeafe;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+  }
+
+  /* ==========================================================================
+     BOX DE EXEMPLO DIDATICO
+     ========================================================================== */
+  .example-ref-panel {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 16px 20px;
+  }
+
+  .example-ref-header {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--brand-navy);
+    margin-bottom: 10px;
+  }
+
+  table.example-ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  table.example-ref-table th {
+    text-align: left;
+    padding: 6px 12px 6px 0;
+    color: var(--text-muted);
+    font-weight: 600;
+    vertical-align: top;
+  }
+
+  table.example-ref-table td {
+    padding: 6px 12px 6px 0;
+    color: var(--text-primary);
+  }
+
+  .matrix-chip-example {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 9999px;
+  }
+
+  /* ==========================================================================
+     MATRIZ DE PROBABILIDADE X IMPACTO (5x5)
+     ========================================================================== */
   .matrix-legend-bar {
     display: flex;
     justify-content: flex-end;
     align-items: center;
     flex-wrap: wrap;
-    gap: 16px;
-    margin: 10px 0 16px;
+    gap: 18px;
+    margin: 12px 0 18px;
     font-size: 12.5px;
-    color: #495057;
+    font-weight: 500;
+    color: var(--text-secondary);
   }
 
   .matrix-legend-item {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    font-weight: 600;
+    gap: 7px;
   }
 
   .legend-dot {
-    width: 14px;
-    height: 14px;
-    border-radius: 3px;
+    width: 12px;
+    height: 12px;
+    border-radius: 9999px;
     display: inline-block;
-    border: 1px solid rgba(0, 0, 0, 0.2);
   }
 
-  .legend-dot.dot-baixa { background-color: #c8e6c9; }
-  .legend-dot.dot-media { background-color: #fff176; }
-  .legend-dot.dot-alta  { background-color: #ff8a80; }
+  .dot-baixa {
+    background-color: var(--baixo-dot);
+    box-shadow: 0 0 0 2px var(--baixo-border);
+  }
+
+  .dot-media {
+    background-color: var(--medio-dot);
+    box-shadow: 0 0 0 2px var(--medio-border);
+  }
+
+  .dot-alta {
+    background-color: var(--alto-dot);
+    box-shadow: 0 0 0 2px var(--alto-border);
+  }
 
   .matrix-table-container {
     width: 100%;
@@ -380,100 +933,101 @@ const modernMatrixAndHeaderCss = `
 
   table.matrix-grid {
     width: 100%;
-    min-width: 700px;
+    min-width: 720px;
     max-width: 960px;
     margin: 0 auto;
     border-collapse: separate;
-    border-spacing: 5px;
+    border-spacing: 6px;
     table-layout: fixed;
-    background-color: transparent;
+    background: transparent;
   }
 
-  /* Celula do canto (Eixo Y / Eixo X) */
   .matrix-grid th.matrix-corner-header {
-    background-color: #f1f3f5;
-    color: #495057;
-    font-size: 11.5px;
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     text-align: center;
     vertical-align: middle;
     padding: 10px 8px;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
     width: 110px;
   }
 
-  /* Cabecalho do Eixo X (Impacto) */
   .matrix-grid th.matrix-axis-x-title {
-    background-color: #e9ecef;
-    color: #111827;
-    font-size: 13px;
-    font-weight: 800;
+    background-color: var(--brand-navy);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
     text-align: center;
-    padding: 10px 12px;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    padding: 10px 14px;
+    border-radius: 8px;
   }
 
-  /* Cabecalhos de Colunas de Impacto */
   .matrix-grid th.matrix-col-header {
-    background-color: #f8f9fa;
-    color: #212529;
-    font-size: 13px;
+    background-color: #f8fafc;
+    color: var(--text-secondary);
+    font-size: 12.5px;
     font-weight: 700;
     text-align: center;
     vertical-align: middle;
-    padding: 12px 6px;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    padding: 10px 6px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
     width: 17.6%;
     line-height: 1.3;
   }
 
-  /* Cabecalhos de Linhas de Probabilidade */
   .matrix-grid th.matrix-prob-label {
-    background-color: #f8f9fa;
-    color: #1a365d;
-    font-size: 15px;
+    background-color: #f8fafc;
+    color: var(--brand-navy);
+    font-size: 14px;
     font-weight: 800;
     text-align: center;
     vertical-align: middle;
-    padding: 10px 8px;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    padding: 8px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
     width: 110px;
   }
 
-  /* Celulas da Matriz 5x5 - sem limites de expansao */
   .matrix-grid td {
     height: auto;
     min-height: 76px;
     vertical-align: middle;
     text-align: center;
     padding: 6px;
-    border-radius: 6px;
-    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
     box-sizing: border-box;
     overflow: visible;
+    transition: all 0.15s ease;
+  }
+
+  .matrix-grid td:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    transform: translateY(-1px);
   }
 
   .matrix-grid td.cell-baixa {
-    background-color: #c8e6c9 !important;
+    background-color: var(--baixo-bg) !important;
+    border: 1.5px solid var(--baixo-border) !important;
   }
 
   .matrix-grid td.cell-media {
-    background-color: #fff176 !important;
+    background-color: var(--medio-bg) !important;
+    border: 1.5px solid var(--medio-border) !important;
   }
 
   .matrix-grid td.cell-alta {
-    background-color: #ff8a80 !important;
+    background-color: var(--alto-bg) !important;
+    border: 1.5px solid var(--alto-border) !important;
   }
 
-  /* Conteudo dentro da celula - acomoda quantos riscos forem adicionados */
   .matrix-cell-content {
     display: flex;
     flex-wrap: wrap;
@@ -487,7 +1041,6 @@ const modernMatrixAndHeaderCss = `
     overflow: visible;
   }
 
-  /* Badges de Riscos na Matriz */
   .matrix-risk-tag {
     display: inline-flex;
     align-items: center;
@@ -496,24 +1049,338 @@ const modernMatrixAndHeaderCss = `
     height: 30px;
     padding: 2px 8px;
     background-color: #ffffff;
-    color: #111827;
-    border: 2px solid #1a365d;
-    border-radius: 5px;
-    font-size: 13px;
+    color: var(--brand-navy);
+    border: 1.5px solid var(--brand-navy);
+    border-radius: 6px;
+    font-size: 12.5px;
     font-weight: 800;
     text-decoration: none;
     line-height: 1;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
-    transition: all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.1);
+    transition: all 0.15s ease;
     cursor: pointer;
   }
 
   .matrix-risk-tag:hover {
-    background-color: #1a365d;
+    background-color: var(--brand-navy);
     color: #ffffff;
-    border-color: #1a365d;
-    transform: translateY(-2px) scale(1.12);
-    box-shadow: 0 4px 10px rgba(26, 54, 93, 0.35);
+    transform: translateY(-2px) scale(1.1);
+    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.25);
+  }
+
+  /* ==========================================================================
+     TABELA DE RISCOS (ESTILO MODERNO LINEAR/NOTION)
+     ========================================================================== */
+  .table-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .table-panel-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+  }
+
+  table.academic-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background-color: var(--bg-surface);
+  }
+
+  table.academic-table th {
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-subtle);
+    text-align: left;
+  }
+
+  table.academic-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: top;
+  }
+
+  table.academic-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.academic-table tr:hover td {
+    background-color: #f8fafc;
+  }
+
+  table.academic-table tr:target td {
+    background-color: var(--medio-bg) !important;
+  }
+
+  .cell-input {
+    width: 100%;
+    background-color: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.45;
+    transition: all 0.15s ease;
+  }
+
+  .cell-input:focus {
+    background-color: #ffffff;
+    border-color: var(--brand-blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    outline: none;
+  }
+
+  textarea.cell-input {
+    resize: vertical;
+    min-height: 48px;
+  }
+
+  select.select-criteria {
+    width: 100%;
+    background-color: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  select.select-criteria:focus {
+    background-color: #ffffff;
+    border-color: var(--brand-blue);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  }
+
+  .level-badge {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    text-align: center;
+  }
+
+  .badge-baixa {
+    background-color: var(--baixo-bg);
+    color: var(--baixo-text);
+    border: 1px solid var(--baixo-border);
+  }
+
+  .badge-media {
+    background-color: var(--medio-bg);
+    color: var(--medio-text);
+    border: 1px solid var(--medio-border);
+  }
+
+  .badge-alta {
+    background-color: var(--alto-bg);
+    color: var(--alto-text);
+    border: 1px solid var(--alto-border);
+  }
+
+  .btn-save-row {
+    background-color: var(--baixo-bg);
+    color: var(--baixo-text);
+    border: 1px solid var(--baixo-border);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .btn-save-row:hover {
+    background-color: #dcfce7;
+    border-color: #86efac;
+    color: #14532d;
+  }
+
+  .btn-delete-row {
+    background-color: var(--alto-bg);
+    color: var(--alto-text);
+    border: 1px solid var(--alto-border);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .btn-delete-row:hover {
+    background-color: #ffe4e6;
+    border-color: #fda4af;
+    color: #881337;
+  }
+
+  /* ==========================================================================
+     TABELAS DE ESCALAS DE REFERÊNCIA
+     ========================================================================== */
+  .scales-tables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 20px;
+    margin-top: 14px;
+  }
+
+  .scale-table-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 10px;
+  }
+
+  table.reference-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--bg-surface);
+  }
+
+  table.reference-table th {
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-subtle);
+    text-align: left;
+  }
+
+  table.reference-table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: top;
+    color: var(--text-secondary);
+  }
+
+  table.reference-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  /* ==========================================================================
+     MODAL DE EXCLUSÃO
+     ========================================================================== */
+  .modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 16px;
+  }
+
+  .modal-box {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 440px;
+    width: 100%;
+    box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.15), 0 8px 10px -6px rgba(15, 23, 42, 0.1);
+  }
+
+  .modal-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 8px;
+  }
+
+  .modal-desc {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .btn-danger-solid {
+    background-color: #e11d48;
+    color: #ffffff;
+    border: 1px solid #e11d48;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .btn-danger-solid:hover {
+    background-color: #be123c;
+    border-color: #be123c;
+  }
+
+  /* ==========================================================================
+     RODAPÉ INSTITUCIONAL
+     ========================================================================== */
+  footer.site-footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-subtle);
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ==========================================================================
+     IMPRESSÃO
+     ========================================================================== */
+  @media print {
+    .noprint, .nav-bar, .table-panel-actions, .project-card-actions { display: none !important; }
+    .site-wrapper { max-width: 100%; padding: 0; }
+    .home-panel, .team-banner, .matrix-wrapper, .table-panel, .scales-section {
+      border: 1px solid #cbd5e1;
+      box-shadow: none;
+      margin-bottom: 16px;
+      padding: 12px;
+    }
+    .cell-input { border: none !important; background: transparent !important; padding: 0 !important; }
   }
 `;
 
@@ -532,8 +1399,7 @@ function generateHtml(turmaKey) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Laboratório de Engenharia de Software I - ${badgeLabel}</title>
 <style>
-${cssContent}
-${modernMatrixAndHeaderCss}
+${MASTER_CSS}
 </style>
 </head>
 <body>
@@ -542,11 +1408,12 @@ ${modernMatrixAndHeaderCss}
   <!-- Cabecalho Institucional Academico -->
   <header class="institutional-header">
     <div class="inst-top-bar">
+      <span class="inst-univ">UEPB &middot; Laboratório de Engenharia de Software I</span>
       <span class="inst-semester" id="inst-badge">${badgeLabel}</span>
     </div>
-    <h1 class="inst-title">Laboratório de Engenharia de Software I</h1>
+    <h1 class="inst-title">Painel de Gestão e Matriz de Riscos</h1>
     <p class="inst-subtitle" id="inst-subtitle">
-      Painel de Riscos dos Projetos de Software
+      Acompanhamento contínuo de incertezas, impacto e planos de mitigação dos projetos acadêmicos
     </p>
     <nav class="nav-bar noprint" id="main-nav-bar">
       <a href="index.html" class="nav-btn nav-btn-primary" id="btn-home-nav">Ver Todos os Projetos</a>
@@ -929,11 +1796,11 @@ function renderHomeView(container) {
   html += '<div class="panel-header-block">';
   html += '  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">';
   html += '    <div>';
-  html += '      <h2 class="panel-title">Projetos da Turma</h2>';
-  html += '      <p class="panel-desc">Escolha a equipe do seu grupo para ver a Matriz de Riscos e acompanhar as ações planejadas.</p>';
+  html += '      <h2 class="panel-title">Projetos de Software da Turma</h2>';
+  html += '      <p class="panel-desc">Selecione uma equipe para gerenciar os riscos de engenharia, probabilidade, impacto e planos de mitigação.</p>';
   html += '    </div>';
   html += '    <div class="noprint">';
-  html += '      <span class="count-tag">Total: ' + totalProjects + ' projetos</span>';
+  html += '      <span class="count-tag">Total: ' + totalProjects + ' equipes</span>';
   html += '    </div>';
   html += '  </div>';
   html += '</div>';
@@ -951,9 +1818,21 @@ function renderHomeView(container) {
     html += '      <h3 class="project-card-title">' + team.name + '</h3>';
     html += '    </div>';
     html += '    <p class="project-card-scope">' + team.description + '</p>';
-    html += '    <div style="margin-top: 8px; font-size: 11.5px; color: var(--text-muted);">';
-    html += '      <strong>PO:</strong> ' + team.po;
+    html += '    <div class="project-card-po-box">';
+    html += '      <span class="po-label">Product Owner:</span> <strong>' + team.po + '</strong>';
     html += '    </div>';
+    if (team.prototipo || team.trello) {
+      html += '    <div class="project-card-links-box">';
+      if (team.prototipo) {
+        const protoType = team.prototipo.includes("figma") ? "Figma" : (team.prototipo.includes("canva") ? "Canva" : "Protótipo");
+        html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="card-shortcut-link">Protótipo (' + protoType + ') &nearr;</a>';
+      }
+      if (team.trello) {
+        const boardType = team.trello.includes("github") ? "GitHub Projects" : "Trello";
+        html += '      <a href="' + team.trello + '" target="_blank" rel="noopener" class="card-shortcut-link">Quadro (' + boardType + ') &nearr;</a>';
+      }
+      html += '    </div>';
+    }
     html += '  </div>';
     html += '  <div>';
     html += '    <div class="project-card-meta">';
@@ -961,7 +1840,7 @@ function renderHomeView(container) {
     html += '      <span class="text-muted">Fase: Planejamento</span>';
     html += '    </div>';
     html += '    <div class="project-card-actions noprint">';
-    html += '      <a href="?equipe=' + team.id + '" class="btn-open-matrix">Abrir Matriz da Equipe</a>';
+    html += '      <a href="?equipe=' + team.id + '" class="btn-open-matrix">Abrir Matriz da Equipe &rarr;</a>';
     html += '    </div>';
     html += '  </div>';
     html += '</div>';
@@ -984,17 +1863,30 @@ function renderTeamView(teamKey, container) {
   html += '<div class="team-banner">';
   html += '  <div class="team-banner-left">';
   html += '    <div class="breadcrumb-nav noprint">';
-  html += '      <a href="index.html">Início</a> / <span>Equipe ' + team.id + '</span>';
+  html += '      <a href="index.html" class="breadcrumb-back-link">&larr; Voltar para Todos os Projetos</a>';
   html += '    </div>';
   html += '    <h2 class="team-banner-title">Projeto: ' + team.name + ' <span class="team-code-tag">' + team.id + '</span></h2>';
-  html += '    <p class="team-banner-desc"><strong>Sobre o software:</strong> ' + team.description + '</p>';
+  html += '    <p class="team-banner-desc">' + team.description + '</p>';
   html += '    <div class="team-members-box">';
-  html += '      <strong>Product Owner:</strong> ' + team.po + ' &nbsp;|&nbsp; <strong>Equipe:</strong> ' + team.integrantes;
+  html += '      <div class="member-row"><strong>Product Owner:</strong> <span>' + team.po + '</span></div>';
+  html += '      <div class="member-row"><strong>Equipe de Engenharia:</strong> <span>' + team.integrantes + '</span></div>';
+  if (team.prototipo || team.trello) {
+    html += '      <div class="team-external-links">';
+    if (team.prototipo) {
+      const protoType = team.prototipo.includes("figma") ? "Figma" : (team.prototipo.includes("canva") ? "Canva" : "Protótipo");
+      html += '        <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="ext-link-btn">Acessar Protótipo (' + protoType + ') &nearr;</a>';
+    }
+    if (team.trello) {
+      const boardType = team.trello.includes("github") ? "GitHub Projects" : "Trello";
+      html += '        <a href="' + team.trello + '" target="_blank" rel="noopener" class="ext-link-btn">Acessar Quadro (' + boardType + ') &nearr;</a>';
+    }
+    html += '      </div>';
+  }
   html += '    </div>';
   html += '  </div>';
   html += '  <div class="team-banner-right noprint">';
   html += '    <span class="count-tag">' + teamRisks.length + (teamRisks.length === 1 ? ' risco cadastrado' : ' riscos cadastrados') + '</span>';
-  html += '    <button type="button" class="btn-action btn-action-primary" onclick="addNewRow(\\'' + team.id + '\\')">+ Adicionar Risco na Tabela</button>';
+  html += '    <button type="button" class="btn-action btn-action-primary" onclick="addNewRow(\\\'' + team.id + '\\\')">+ Adicionar Risco na Tabela</button>';
   html += '  </div>';
   html += '</div>';
 
