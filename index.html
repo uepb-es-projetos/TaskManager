@@ -107,41 +107,46 @@
   .inst-topbar-actions {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
   }
 
   .topbar-turma-badge {
     font-size: 11px;
     font-weight: 700;
     color: #FFFFFF;
-    background-color: var(--uepb-red);
-    padding: 2.5px 9px;
-    border-radius: 3px;
-    letter-spacing: 0.03em;
+    background: transparent;
+    padding: 0;
+    border: none;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     line-height: 1.3;
     display: inline-flex;
     align-items: center;
   }
 
+  .topbar-sep {
+    color: #64748B;
+    font-size: 11px;
+    user-select: none;
+  }
+
   .topbar-btn-refresh {
     font-size: 11px;
-    font-weight: 600;
-    color: var(--uepb-black);
-    background-color: #FFFFFF;
-    border: 1px solid #CBD5E1;
-    padding: 2.5px 9px;
-    border-radius: 3px;
+    font-weight: 500;
+    color: #FFFFFF;
+    background: transparent;
+    border: none;
+    padding: 0;
     cursor: pointer;
     line-height: 1.3;
     display: inline-flex;
     align-items: center;
-    transition: all 0.15s ease;
+    transition: opacity 0.15s ease;
   }
 
   .topbar-btn-refresh:hover {
-    background-color: #F1F5F9;
-    border-color: #94A3B8;
+    opacity: 0.8;
+    text-decoration: underline;
   }
 
   /* CABECALHO PRINCIPAL UNIFICADO E ELEGANTE */
@@ -1197,6 +1202,7 @@
     </div>
     <div class="inst-topbar-actions">
       <span class="topbar-turma-badge">Turma da Noite</span>
+      <span class="topbar-sep">&middot;</span>
       <button id="btn-refresh" class="topbar-btn-refresh" onclick="fetchIssues(true)">Atualizar Dados</button>
     </div>
   </div>
