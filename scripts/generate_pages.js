@@ -1931,11 +1931,11 @@ function renderHomeView(container) {
     html += '    <div class="project-resources-cell">';
     if (team.prototipo) {
       const protoType = team.prototipo.includes("figma") ? "Figma" : (team.prototipo.includes("canva") ? "Canva" : "Protótipo");
-      html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn" title="Protótipo do Projeto">Protótipo (' + protoType + ') &nearr;</a>';
+      html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn" title="Protótipo do Projeto">Protótipo (' + protoType + ')</a>';
     }
     if (team.trello) {
       const boardType = team.trello.includes("github") ? "GitHub" : "Trello";
-      html += '      <a href="' + team.trello + '" target="_blank" rel="noopener" class="resource-badge-btn" title="Quadro de Tarefas">Quadro (' + boardType + ') &nearr;</a>';
+      html += '      <a href="' + team.trello + '" target="_blank" rel="noopener" class="resource-badge-btn" title="Quadro de Tarefas">Quadro (' + boardType + ')</a>';
     }
     if (!team.prototipo && !team.trello) {
       html += '      <span style="font-size: 11px; color: var(--text-muted);">&mdash;</span>';
@@ -1944,7 +1944,7 @@ function renderHomeView(container) {
 
     html += '    <div class="project-action-cell noprint">';
     html += '      <span class="risk-count-indicator">' + count + (count === 1 ? ' risco' : ' riscos') + '</span>';
-    html += '      <a href="?equipe=' + team.id + '" class="btn-access-matrix">Acessar Matriz &rarr;</a>';
+    html += '      <a href="?equipe=' + team.id + '" class="btn-access-matrix">Acessar Matriz</a>';
     html += '    </div>';
     html += '  </div>';
   });
@@ -1968,7 +1968,7 @@ function renderTeamView(teamKey, container) {
   html += '<div class="team-header-panel">';
   html += '  <div class="team-top-row">';
   html += '    <div class="breadcrumb-nav noprint">';
-  html += '      <a href="index.html" class="btn-back-link">&larr; Voltar para o Diretório de Projetos</a>';
+  html += '      <a href="index.html" class="btn-back-link">Voltar para o Diretório de Projetos</a>';
   html += '    </div>';
   html += '    <div class="noprint">';
   html += '      <button type="button" class="btn-action-primary" onclick="addNewRow(selectedTeam)">+ Adicionar Risco</button>';
@@ -1983,11 +1983,11 @@ function renderTeamView(teamKey, container) {
     html += '    <div class="detail-field-links">';
     if (team.prototipo) {
       const protoType = team.prototipo.includes("figma") ? "Figma" : (team.prototipo.includes("canva") ? "Canva" : "Protótipo");
-      html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Protótipo (' + protoType + ') &nearr;</a>';
+      html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Protótipo (' + protoType + ')</a>';
     }
     if (team.trello) {
       const boardType = team.trello.includes("github") ? "GitHub" : "Trello";
-      html += '      <a href="' + team.trello + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Quadro (' + boardType + ') &nearr;</a>';
+      html += '      <a href="' + team.trello + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Quadro (' + boardType + ')</a>';
     }
     html += '    </div>';
   }
