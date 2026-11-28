@@ -369,10 +369,12 @@ const MASTER_CSS = `
   .inst-topbar-inner {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 5px 24px;
+    padding: 6px 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
   }
 
   .inst-topbar-title {
@@ -380,22 +382,47 @@ const MASTER_CSS = `
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: #E2E8F0;
+    font-size: 11px;
   }
 
-  .inst-topbar-links {
+  .inst-topbar-actions {
     display: flex;
-    gap: 18px;
+    align-items: center;
+    gap: 10px;
   }
 
-  .inst-topbar-link {
-    color: #CBD5E1;
-    text-decoration: none;
-    transition: color 0.15s;
-  }
-
-  .inst-topbar-link:hover {
+  .topbar-turma-badge {
+    font-size: 11px;
+    font-weight: 700;
     color: #FFFFFF;
-    text-decoration: underline;
+    background-color: var(--uepb-red);
+    padding: 2.5px 9px;
+    border-radius: 3px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    line-height: 1.3;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .topbar-btn-refresh {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--uepb-black);
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    padding: 2.5px 9px;
+    border-radius: 3px;
+    cursor: pointer;
+    line-height: 1.3;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.15s ease;
+  }
+
+  .topbar-btn-refresh:hover {
+    background-color: #F1F5F9;
+    border-color: #94A3B8;
   }
 
   /* CABECALHO PRINCIPAL UNIFICADO E ELEGANTE */
@@ -1469,10 +1496,9 @@ ${MASTER_CSS}
     <div class="inst-topbar-title">
       Universidade Estadual da Paraíba &middot; Campus VII
     </div>
-    <div class="inst-topbar-links">
-      <a href="https://uepb.edu.br/acesso-a-informacao/" target="_blank" rel="noopener" class="inst-topbar-link">Acesso à Informação</a>
-      <a href="https://transparencia.uepb.edu.br/" target="_blank" rel="noopener" class="inst-topbar-link">Transparência</a>
-      <a href="https://ouvidoria.uepb.edu.br/" target="_blank" rel="noopener" class="inst-topbar-link">Ouvidoria</a>
+    <div class="inst-topbar-actions">
+      <span class="topbar-turma-badge">${badgeLabel}</span>
+      <button id="btn-refresh" class="topbar-btn-refresh" onclick="fetchIssues(true)">Atualizar Dados</button>
     </div>
   </div>
 </div>
@@ -1489,10 +1515,6 @@ ${MASTER_CSS}
         <span class="brand-discipline">Laboratório de Engenharia de Software I</span>
         <span class="brand-sub">Painel de Acompanhamento e Matriz de Riscos dos Projetos</span>
       </div>
-    </div>
-    <div class="header-actions noprint">
-      <span class="turma-badge-pill">${badgeLabel}</span>
-      <button id="btn-refresh" class="btn-refresh-data" onclick="fetchIssues(true)">Atualizar Dados</button>
     </div>
   </div>
 </header>
