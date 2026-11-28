@@ -608,7 +608,7 @@ const MATRIX_LEVELS = {
 };
 
 // DONO E REPOSITÓRIO NO GITHUB
-const REPO_INFO = { owner: "Rebecabl", repo: "${repoName}" };
+const REPO_INFO = { owner: "uepb-es-projetos", repo: "${repoName}" };
 
 // PARSER DE ISSUES DO GITHUB
 function parseIssueBody(bodyText) {
