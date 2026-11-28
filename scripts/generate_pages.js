@@ -448,9 +448,9 @@ const modernMatrixAndHeaderCss = `
     width: 110px;
   }
 
-  /* Celulas da Matriz 5x5 */
+  /* Celulas da Matriz 5x5 - sem limites de expansao */
   .matrix-grid td {
-    height: 76px;
+    height: auto;
     min-height: 76px;
     vertical-align: middle;
     text-align: center;
@@ -458,6 +458,7 @@ const modernMatrixAndHeaderCss = `
     border-radius: 6px;
     border: 1px solid rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
+    overflow: visible;
   }
 
   .matrix-grid td.cell-baixa {
@@ -472,7 +473,7 @@ const modernMatrixAndHeaderCss = `
     background-color: #ff8a80 !important;
   }
 
-  /* Conteudo dentro da celula */
+  /* Conteudo dentro da celula - acomoda quantos riscos forem adicionados */
   .matrix-cell-content {
     display: flex;
     flex-wrap: wrap;
@@ -481,8 +482,9 @@ const modernMatrixAndHeaderCss = `
     gap: 6px;
     min-height: 56px;
     width: 100%;
-    padding: 2px;
+    padding: 4px;
     box-sizing: border-box;
+    overflow: visible;
   }
 
   /* Badges de Riscos na Matriz */
@@ -806,14 +808,7 @@ function getTeamRisks(teamKey) {
   }
 
   if (localRisks.length > 0) {
-    const seen = new Set();
-    const cleanLocal = localRisks.filter(function(r) {
-      const key = (r.issueNumber ? 'issue_' + r.issueNumber : '') + '|' + (r.risco || '').trim();
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    });
-    return cleanLocal.map(function(r, idx) {
+    return localRisks.map(function(r, idx) {
       return Object.assign({}, r, { code: "R" + (idx + 1) });
     });
   }
@@ -1102,10 +1097,13 @@ function renderTeamView(teamKey, container) {
   // Tabela de Registro de Riscos
   html += '<div class="table-panel">';
   html += '  <div class="table-panel-header">';
-  html += '    <h3 class="panel-title">Tabela de Riscos da Equipe</h3>';
+  html += '    <div>';
+  html += '      <h3 class="panel-title">Tabela de Riscos da Equipe</h3>';
+  html += '      <p class="panel-desc">Cadastre quantos riscos forem necessários para o projeto (sem limite de quantidade). Preencha os campos e clique em Salvar Alterações.</p>';
+  html += '    </div>';
   html += '    <div class="table-panel-actions noprint">';
   html += '      <button id="btn-save-team" class="btn-action btn-action-save" title="Salva os dados digitados na tabela">Salvar Alterações</button>';
-  html += '      <button id="btn-add-row" class="btn-action btn-action-add">+ Adicionar Linha</button>';
+  html += '      <button id="btn-add-row" class="btn-action btn-action-add">+ Adicionar Linha (Sem Limite)</button>';
   html += '      <button id="btn-reset-team" class="btn-action" title="Recarrega os dados salvos">Recarregar Dados</button>';
   html += '      <button onclick="window.print()" class="btn-action">Imprimir / Salvar PDF</button>';
   html += '    </div>';
@@ -1131,7 +1129,7 @@ function renderTeamView(teamKey, container) {
 
   if (teamRisks.length === 0) {
     html += '        <tr id="empty-row"><td colspan="9" style="text-align:center; padding: 24px; color: #6c757d;">';
-    html += '          Nenhum risco adicionado ainda. Clique em <strong>+ Adicionar Linha</strong> para preencher os riscos na tabela e clique em <strong>Salvar Alterações</strong>.';
+    html += '          Nenhum risco adicionado ainda. Clique em <strong>+ Adicionar Linha</strong> para preencher os riscos da equipe (sem limite de quantidade) e clique em <strong>Salvar Alterações</strong>.';
     html += '        </td></tr>';
   } else {
     teamRisks.forEach(function(r) {
@@ -1290,7 +1288,7 @@ function addNewRow(teamKey) {
   saveTeamRisks(teamKey, risks);
   renderApp();
 
-  showSaveFeedback("Nova linha " + newCode + " adicionada! Preencha os campos e clique no botão verde 'Salvar Alterações'.");
+  showSaveFeedback("Nova linha " + newCode + " adicionada! Não há limite de riscos. Preencha os campos e clique em 'Salvar Alterações'.");
 
   setTimeout(function() {
     const newRow = document.getElementById('row-' + newCode);
