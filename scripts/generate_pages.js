@@ -1444,6 +1444,9 @@ function generateHtml(turmaKey) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>Laboratório de Engenharia de Software I - UEPB - ${badgeLabel}</title>
 <style>
 ${MASTER_CSS}
@@ -1481,7 +1484,6 @@ ${MASTER_CSS}
     <div class="header-actions noprint">
       <span class="turma-badge-pill">${badgeLabel}</span>
       <button id="btn-refresh" class="btn-refresh-data" onclick="fetchIssues(true)">Atualizar Dados</button>
-      <button id="btn-new-risk-header" class="btn-header-add" style="display:none;">+ Adicionar Risco</button>
     </div>
   </div>
 </header>
@@ -1491,7 +1493,7 @@ ${MASTER_CSS}
   <div class="context-bar-inner">
     <div class="context-title-group" id="context-title-container">
       <span class="context-title">Diretório de Projetos</span>
-      <span class="context-meta-tag">${badgeLabel} &middot; Semestre 2026.2</span>
+      <span class="context-meta-tag">Semestre 2026.2</span>
     </div>
     <div>
       <input type="text" id="uepb-search-input" class="search-input-box" placeholder="Buscar projeto, PO ou equipe..." oninput="handleSearchFilter(this.value)">
@@ -1857,25 +1859,12 @@ async function fetchIssues(isManualClick) {
 // ATUALIZAÇÃO DO CABEÇALHO E NAVEGAÇÃO
 function updateHeaderNavigation(selectedTeam) {
   const btnHome = document.getElementById("btn-home-nav");
-  const btnNewRisk = document.getElementById("btn-new-risk-header");
 
   if (btnHome) {
     if (selectedTeam) {
       btnHome.classList.remove("nav-btn-primary");
     } else {
       btnHome.classList.add("nav-btn-primary");
-    }
-  }
-
-  if (btnNewRisk) {
-    if (selectedTeam && TEAMS[selectedTeam]) {
-      btnNewRisk.style.display = "inline-flex";
-      btnNewRisk.onclick = function(e) {
-        e.preventDefault();
-        addNewRow(selectedTeam);
-      };
-    } else {
-      btnNewRisk.style.display = "none";
     }
   }
 }
@@ -1969,9 +1958,6 @@ function renderTeamView(teamKey, container) {
   html += '  <div class="team-top-row">';
   html += '    <div class="breadcrumb-nav noprint">';
   html += '      <a href="index.html" class="btn-back-link">Voltar para o Diretório de Projetos</a>';
-  html += '    </div>';
-  html += '    <div class="noprint">';
-  html += '      <button type="button" class="btn-action-primary" onclick="addNewRow(selectedTeam)">+ Adicionar Risco</button>';
   html += '    </div>';
   html += '  </div>';
   html += '  <h2 class="team-project-title">Projeto: ' + team.name + ' <span class="team-tag-pill">' + team.id + '</span></h2>';
@@ -2080,7 +2066,7 @@ function renderTeamView(teamKey, container) {
   html += '    </div>';
   html += '    <div class="table-actions-group noprint">';
   html += '      <button id="btn-save-team" class="btn-action-dark" title="Salvar alterações">Salvar Alterações</button>';
-  html += '      <button id="btn-add-row" class="btn-action-primary">+ Adicionar Linha (Sem Limite)</button>';
+  html += '      <button id="btn-add-row" class="btn-action-primary">+ Adicionar Risco</button>';
   html += '      <button id="btn-reset-team" class="btn-action-neutral" title="Recarrega os dados">Recarregar</button>';
   html += '      <button onclick="window.print()" class="btn-action-neutral">Imprimir / PDF</button>';
   html += '    </div>';
@@ -2106,7 +2092,7 @@ function renderTeamView(teamKey, container) {
 
   if (teamRisks.length === 0) {
     html += '        <tr id="empty-row"><td colspan="9" style="text-align:center; padding: 24px; color: var(--text-muted);">';
-    html += '          Nenhum risco cadastrado ainda. Clique em <strong>+ Adicionar Linha</strong> para inserir os riscos da equipe e clique em <strong>Salvar Alterações</strong>.';
+    html += '          Nenhum risco cadastrado ainda. Clique em <strong>+ Adicionar Risco</strong> para inserir os riscos da equipe e clique em <strong>Salvar Alterações</strong>.';
     html += '        </td></tr>';
   } else {
     teamRisks.forEach(function(r) {
