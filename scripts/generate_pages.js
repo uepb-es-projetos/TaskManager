@@ -1542,16 +1542,16 @@ const MASTER_CSS = `
     }
 
     .col-risco, table.data-grid-table td:nth-child(2) {
-      width: 21% !important;
+      width: 16% !important;
     }
 
     .col-causa, table.data-grid-table td:nth-child(3) {
-      width: 21% !important;
+      width: 20% !important;
     }
 
     .col-prob, table.data-grid-table td:nth-child(4) {
-      width: 11% !important;
-      font-size: 6.5pt !important;
+      width: 15% !important;
+      font-size: 7pt !important;
       text-align: center !important;
       vertical-align: middle !important;
     }
@@ -1569,11 +1569,11 @@ const MASTER_CSS = `
     }
 
     .col-resposta, table.data-grid-table td:nth-child(7) {
-      width: 15% !important;
+      width: 16% !important;
     }
 
     .col-resp, table.data-grid-table td:nth-child(8) {
-      width: 12% !important;
+      width: 13% !important;
       vertical-align: middle !important;
     }
 
