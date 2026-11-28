@@ -1479,22 +1479,23 @@ const MASTER_CSS = `
 
     .print-cell-text {
       display: block !important;
-      font-size: 8.5pt !important;
+      font-size: 8pt !important;
       line-height: 1.35 !important;
       color: #0F172A !important;
       white-space: pre-wrap !important;
-      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      word-break: normal !important;
     }
 
     .table-responsive-box {
       overflow: visible !important;
-      border: 1px solid #CBD5E1 !important;
+      border: none !important;
       border-radius: 0 !important;
     }
 
     table.data-grid-table {
       width: 100% !important;
-      table-layout: fixed !important;
+      table-layout: auto !important;
       border-collapse: collapse !important;
       page-break-inside: auto;
     }
@@ -1509,8 +1510,9 @@ const MASTER_CSS = `
       padding: 6px 8px !important;
       border: 1px solid #CBD5E1 !important;
       background: #FFFFFF !important;
-      font-size: 8.5pt !important;
+      font-size: 8pt !important;
       vertical-align: top !important;
+      box-sizing: border-box !important;
     }
 
     table.data-grid-table th {
@@ -1519,27 +1521,69 @@ const MASTER_CSS = `
       font-size: 7.5pt !important;
       font-weight: 700 !important;
       text-transform: uppercase !important;
-      letter-spacing: 0.04em !important;
+      letter-spacing: 0.02em !important;
+      text-align: left !important;
     }
 
+    /* Colunas estreitas com texto curto: ajustam ao conteúdo sem encavalar */
     table.data-grid-table th:nth-child(1),
-    table.data-grid-table td:nth-child(1) { width: 4% !important; text-align: center !important; vertical-align: middle !important; }
-    table.data-grid-table th:nth-child(2),
-    table.data-grid-table td:nth-child(2) { width: 22% !important; }
-    table.data-grid-table th:nth-child(3),
-    table.data-grid-table td:nth-child(3) { width: 22% !important; }
+    table.data-grid-table td:nth-child(1) {
+      width: 1% !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
     table.data-grid-table th:nth-child(4),
-    table.data-grid-table td:nth-child(4) { width: 8% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table td:nth-child(4) {
+      width: 1% !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
     table.data-grid-table th:nth-child(5),
-    table.data-grid-table td:nth-child(5) { width: 8% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table td:nth-child(5) {
+      width: 1% !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
     table.data-grid-table th:nth-child(6),
-    table.data-grid-table td:nth-child(6) { width: 7% !important; text-align: center !important; vertical-align: middle !important; }
+    table.data-grid-table td:nth-child(6) {
+      width: 1% !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
+    /* Colunas de texto descritivo: distribuem espaço sem truncar palavras */
+    table.data-grid-table th:nth-child(2),
+    table.data-grid-table td:nth-child(2) {
+      width: 25% !important;
+    }
+
+    table.data-grid-table th:nth-child(3),
+    table.data-grid-table td:nth-child(3) {
+      width: 25% !important;
+    }
+
     table.data-grid-table th:nth-child(7),
-    table.data-grid-table td:nth-child(7) { width: 20% !important; }
+    table.data-grid-table td:nth-child(7) {
+      width: 25% !important;
+    }
+
     table.data-grid-table th:nth-child(8),
-    table.data-grid-table td:nth-child(8) { width: 9% !important; vertical-align: middle !important; }
+    table.data-grid-table td:nth-child(8) {
+      width: 16% !important;
+      vertical-align: middle !important;
+    }
+
     table.data-grid-table th:nth-child(9),
-    table.data-grid-table td:nth-child(9) { display: none !important; }
+    table.data-grid-table td:nth-child(9) {
+      display: none !important;
+    }
 
     .risk-badge-level {
       display: inline-block !important;
