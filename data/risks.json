@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T13:44:49.808Z",
-  "total": 17,
+  "updatedAt": "2026-12-01T14:37:12.435Z",
+  "total": 18,
   "issues": [
+    {
+      "number": 20,
+      "title": "[E3] O usuário não conseguir entender as informações apresentadas no relató",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nO usuário não conseguir entender as informações apresentadas no relatório, principalmente as notas e recomendações geradas pelo sistema.\n\n### Causa e consequência\n\nComo o sistema será utilizado principalmente por donos de pequenas empresas que não possuem um setor de RH, existe o risco de algumas informações serem difíceis de entender. Com isso, o usuário pode não compreender os resultados e acabar deixando de utilizar o sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEsse risco merece atenção porque o relatório é uma das partes mais importantes do sistema. Não adianta apresentar notas e recomendações se o usuário não entender o que elas significam. Como muitos donos de pequenas empresas não têm experiência com ferramentas de RH, uma explicação complicada pode prejudicar o uso do sistema.\n\n### Ação preventiva / Resposta ao risco\n\nUtilizar uma linguagem simples no relatório, explicando o motivo de cada nota e recomendação. Também realizar testes com possíveis usuários para identificar quais informações estão difíceis de entender e melhorar esses pontos.\n\n### Responsável pelo acompanhamento\n\nBrendon Sobral Matias",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/20",
+      "created_at": "2026-12-01T14:36:53Z",
+      "updated_at": "2026-12-01T14:36:53Z",
+      "user": {
+        "login": "brendomatias"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 19,
       "title": "[E3] Falta de tempo da equipe",
