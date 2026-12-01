@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:02:08.895Z",
-  "total": 27,
+  "updatedAt": "2026-12-01T22:04:42.421Z",
+  "total": 28,
   "issues": [
+    {
+      "number": 30,
+      "title": "[R19]",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nLentidão no carregamento das informações\n\n### Causa e consequência\n\nConsultas pouco eficientes ao banco de dados ou excesso de informações processadas podem prejudicar o desempenho da aplicação e causar insatisfação nos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nEsse risco foi escolhido porque o desempenho da aplicação influencia diretamente a experiência dos usuários. Demoras no carregamento de informações podem dificultar a busca por profissionais e a utilização dos serviços oferecidos.\n\n### Ação preventiva / Resposta ao risco\n\nOtimizar as consultas ao banco de dados e realizar testes de desempenho durante o desenvolvimento.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/30",
+      "created_at": "2026-12-01T22:04:23Z",
+      "updated_at": "2026-12-01T22:04:23Z",
+      "user": {
+        "login": "stephanyg-lang"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 29,
       "title": "[R18]",
