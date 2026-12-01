@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T16:59:11.088Z",
-  "total": 23,
+  "updatedAt": "2026-12-01T21:31:12.938Z",
+  "total": 24,
   "issues": [
+    {
+      "number": 26,
+      "title": "[R16]",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nAcesso indevido às informações pessoais de clientes e profissionais cadastrados.\n\n### Causa e consequência\n\nFalta de mecanismos adequados de segurança e controle de acesso. Pode permitir que pessoas não autorizadas visualizem ou alterem informações dos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEsse risco foi escolhido porque a aplicação trabalha com informações pessoais de clientes e profissionais. Garantir a segurança desses dados é importante para preservar a privacidade dos usuários e a confiabilidade da plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar autenticação de usuários, controle de permissões e validação de acesso às informações.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/26",
+      "created_at": "2026-12-01T21:30:54Z",
+      "updated_at": "2026-12-01T21:30:54Z",
+      "user": {
+        "login": "stephanyg-lang"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 25,
       "title": "[E3]",
