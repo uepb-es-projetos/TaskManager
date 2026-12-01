@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:37:53.203Z",
+  "updatedAt": "2026-12-01T12:38:22.025Z",
   "total": 11,
   "issues": [
     {
@@ -19,11 +19,11 @@
     },
     {
       "number": 12,
-      "title": "[E1] Falha no controle do prazo máximo de 24 horas para resposta às solicitação",
+      "title": "[E9] Falha no controle do prazo máximo de 24 horas para resposta às solicitação",
       "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalha no controle do prazo máximo de 24 horas para resposta às solicitações.\n\n### Causa e consequência\n\nErros na implementação do controle de tempo. Solicitações podem permanecer pendentes além do prazo estabelecido, se as solicitações são feitas em dias úteis, se contabiliza finais de semanas e feriados. Além do horário ser muito longo para serviços emergenciais, que necessitam de uma resposta rápida do prestados.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO prazo de 24 horas é uma regra de negócio do sistema. Seu funcionamento incorreto pode comprometer o controle das solicitações e a organização dos atendimentos.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar e testar o controle de prazo considerando diferentes horários de envio e resposta, avaliando o nivl de necessidade, deixar abas explicativas de como funciona esse prazo de aceitação.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor UX/UI e back-end",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/12",
       "created_at": "2026-12-01T12:37:34Z",
-      "updated_at": "2026-12-01T12:37:34Z",
+      "updated_at": "2026-12-01T12:38:01Z",
       "user": {
         "login": "qamelia-web"
       },
