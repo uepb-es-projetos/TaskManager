@@ -1,0 +1,35 @@
+{
+  "repository": "uepb-es-projetos/TaskManager",
+  "updatedAt": "2026-12-01T03:49:14.788Z",
+  "total": 2,
+  "issues": [
+    {
+      "number": 3,
+      "title": "[E1]",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nNAO TEM GTAÇA\n\n### Causa e consequência\n\n<img width=\"149\" height=\"148\" alt=\"image-removebg-preview\" src=\"https://github.com/user-attachments/assets/927caf5f-1df1-4f51-9c4b-ff7f0d811d13\" />\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\n<img width=\"149\" height=\"148\" alt=\"image-removebg-preview\" src=\"https://github.com/user-attachments/assets/57cd0351-3ca1-4a77-9263-c0a66e331f89\" />\n\n### Ação preventiva / Resposta ao risco\n\n<img width=\"149\" height=\"148\" alt=\"image-removebg-preview\" src=\"https://github.com/user-attachments/assets/5441e569-54ce-4318-b996-c77c938e3c24\" />\n\n### Responsável pelo acompanhamento\n\nAFRF",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/3",
+      "created_at": "2026-11-26T20:20:24Z",
+      "updated_at": "2026-11-26T20:20:24Z",
+      "user": {
+        "login": "lorydc"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "[E1] Dificuldade na integração com API externa de geolocalização",
+      "body": "### Equipe\n\nE1\n\n### Risco\n\nDificuldade na integração com API externa de geolocalização\n\n### Causa e consequência\n\nPouca familiaridade da equipe com a biblioteca de mapas. Pode inviabilizar a busca e o filtro de oportunidades por proximidade geográfica.\n\n### Probabilidade\n\n50%\n\n### Impacto\n\nAlto\n\n### Justificativa da classificação\n\nA equipe nunca integrou serviços de mapas nesta stack tecnica (Probabilidade 50%). A localizacao geografica e requisito essencial do prototipo (Impacto Alto).\n\n### Resposta ao risco\n\nMitigar: Desenvolver uma prova de conceito tecnica com a API de mapas no inicio do desenvolvimento e consultar a documentacao oficial.\n\n### Responsável\n\nIntegrante do Front-end",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/2",
+      "created_at": "2026-11-25T19:55:45Z",
+      "updated_at": "2026-11-25T21:16:15Z",
+      "user": {
+        "login": "Rebecabl"
+      },
+      "labels": [
+        "risco"
+      ]
+    }
+  ]
+}
