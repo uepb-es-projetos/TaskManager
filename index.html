@@ -1097,13 +1097,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E1",
-      "risco": "Atraso para integrar a busca de prestadores por cidade/bairro entre front-end e back-end",
-      "causaConsequencia": "Mudanças nos nomes dos campos retornados pela API podem quebrar os filtros de serviços na tela principal.",
-      "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Combinar o formato exato dos dados entre front e back antes de codificar e testar juntos a listagem.",
-      "responsavel": "Amélia Queiroes (PO) e equipe de desenvolvimento",
+      "risco": "Atraso na entrega das funcionalidades principais por tentativa de implementar recursos extras antes do fluxo básico",
+      "causaConsequencia": "Com o prazo limitado do semestre, gastar tempo em busca avançada por mapa/localização pode impedir que o cadastro de prestadores e a solicitação de serviços fiquem funcionais.",
+      "probabilidade": "70%",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Priorizar o MVP no backlog (cadastro, listagem por categoria/cidade e contato), deixando mapa interativo e avaliações para o final.",
+      "responsavel": "Amélia de Morais Queiroes (PO) e Requisitos",
       "isExample": true
     }
   ],
@@ -1111,13 +1111,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E2",
-      "risco": "Dificuldade da equipe para implementar a tela de login e controle de acesso",
-      "causaConsequencia": "Pouca prática com autenticação pode atrasar o cadastro de candidatos e empresas ou deixar rotas desprotegidas.",
-      "probabilidade": "70%",
+      "risco": "Dificuldade técnica da equipe na implementação de autenticação e níveis de acesso atrasar outras funcionalidades",
+      "causaConsequencia": "Pouca prática com a tecnologia escolhida para login e permissões (candidato vs. empresa) pode travar a integração das telas principais dentro do prazo.",
+      "probabilidade": "50%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Usar uma biblioteca pronta de autenticação logo no início do projeto e testar o fluxo com o QA antes das demais telas.",
-      "responsavel": "Alice Germano e Giovanni Miguel (QA)",
+      "resposta": "Adotar uma biblioteca pronta de autenticação e resolver login e permissões logo na primeira entrega antes das telas de candidatura.",
+      "responsavel": "Isaque Batista e Pedro Ferreira (POs)",
       "isExample": true
     }
   ],
@@ -1125,13 +1125,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E3",
-      "risco": "Retrabalho no banco de dados após mudanças nos requisitos das vagas",
-      "causaConsequencia": "Se surgirem novos campos obrigatórios para as vagas durante o semestre, será preciso alterar tabelas e formulários já prontos.",
+      "risco": "Mudanças ou indefinições nos critérios de avaliação de vagas gerarem retrabalho no código e no banco",
+      "causaConsequencia": "Dificuldade inicial da equipe para alinhar o que a tela de análise da vaga precisa exibir reduz o tempo disponível para testar e entregar o sistema.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Fechar o modelo inicial do banco de dados logo nas primeiras semanas e validar os campos das vagas com a equipe.",
-      "responsavel": "Thadeu Alves (PO) e Júlio César (Qualidade)",
+      "resposta": "Fechar os critérios mínimos de avaliação com base no protótipo antes de criar as tabelas do banco e revisar semanalmente com o grupo.",
+      "responsavel": "Thadeu Alves Lima (PO) e Brendon Sobral (Requisitos)",
       "isExample": true
     }
   ],
@@ -1139,13 +1139,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E4",
-      "risco": "Layout do formulário de inscrição quebrar na tela do celular durante a apresentação",
-      "causaConsequencia": "Telas testadas apenas no computador costumam ficar desalinhadas ou difíceis de preencher no celular.",
+      "risco": "Falta de tempo para concluir módulos secundários (cursos preparatórios e avaliações práticas) junto com as vagas",
+      "causaConsequencia": "Como o projeto tem várias frentes no mesmo semestre, tentar desenvolver tudo em paralelo pode deixar o sistema incompleto na apresentação.",
       "probabilidade": "70%",
-      "impacto": "Baixo",
-      "nivel": "Médio",
-      "resposta": "Testar as telas no modo responsivo do navegador e no celular antes de concluir cada tarefa.",
-      "responsavel": "Hudson Clementino (UX)",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Priorizar o fluxo essencial (cadastro do candidato, exibição das trilhas e candidatura) e limitar os extras iniciais para garantir entrega funcional.",
+      "responsavel": "Deivid Mamede (PO) e Lewis Christian (Qualidade)",
       "isExample": true
     }
   ],
@@ -1153,13 +1153,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E5",
-      "risco": "Sistema ficar sem vagas de exemplo cadastradas para demonstrar os filtros na entrega",
-      "causaConsequencia": "Focar só no código e deixar o cadastro de dados para a véspera pode atrapalhar a demonstração da busca funcionando.",
+      "risco": "Integração entre front-end e back-end ficar para o fim do prazo e gerar falhas na entrega",
+      "causaConsequencia": "Se a equipe desenvolver telas e API de forma isolada por falta de alinhamento técnico, a listagem de vagas de estágio pode não funcionar a tempo.",
       "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Criar um conjunto simples de vagas fictícias no banco para testar os filtros de estágio desde a primeira entrega.",
-      "responsavel": "Pedro Henrique (PO) e Luis Eduardo (Doc)",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Realizar entregas incrementais semanais conectando pelo menos uma funcionalidade completa do banco até a tela desde o início.",
+      "responsavel": "Pedro Henrique (PO) e Victor Thadeu (Scrum Master)",
       "isExample": true
     }
   ]
