@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T21:59:30.452Z",
-  "total": 26,
+  "updatedAt": "2026-12-01T22:02:08.895Z",
+  "total": 27,
   "issues": [
+    {
+      "number": 29,
+      "title": "[R18]",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nUsuários encontrarem dificuldades para navegar e utilizar as funcionalidades do sistema.\n\n### Causa e consequência\n\nUma interface pouco intuitiva ou com informações mal organizadas pode dificultar a solicitação de serviços e o acesso às informações dos profissionais.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nEsse risco foi escolhido porque a facilidade de utilização é essencial para que clientes e profissionais consigam acessar as funcionalidades sem dificuldades. Uma interface confusa pode desestimular o uso da plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nRealizar testes de usabilidade, revisar a organização das telas e melhorar a clareza das informações e dos botões.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor UX/UI.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/29",
+      "created_at": "2026-12-01T22:01:53Z",
+      "updated_at": "2026-12-01T22:01:53Z",
+      "user": {
+        "login": "stephanyg-lang"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 28,
       "title": "[R17]",
