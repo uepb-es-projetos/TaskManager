@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T15:05:19.957Z",
-  "total": 20,
+  "updatedAt": "2026-12-01T16:16:53.050Z",
+  "total": 21,
   "issues": [
+    {
+      "number": 23,
+      "title": "[E3] - adição de R06 - Dados insuficientes sobre salários para a região de Patos.",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nDados insuficientes sobre salários para a região de Patos.\n\n### Causa e consequência\n\nEm razão do reduzido volume de registros por cargo no município, os dados do Novo CAGED podem não oferecer representatividade estatística suficiente, o que fragiliza a confiabilidade da comparação salarial prevista no RF03.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA comparação com o mercado local constitui um dos principais diferenciais do VagaCerta, o que foi validado durante a investigação e reforçado como demanda na Entrevista 1. Contudo, em razão de Patos ser um município de porte médio, sua representatividade nas bases salariais é reduzida, sendo provável a insuficiência de amostras por cargo.\n\n### Ação preventiva / Resposta ao risco\n\nVerificar, ainda nas etapas iniciais, a disponibilidade dos dados salariais e, caso não haja amostras suficientes no âmbito municipal, adotar a faixa salarial regional como alternativa, indicando a fonte das informações no relatório.\n\n### Responsável pelo acompanhamento\n\nGustavo Benjamin Carreiro (Qualidade e Doc)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/23",
+      "created_at": "2026-12-01T16:16:33Z",
+      "updated_at": "2026-12-01T16:16:33Z",
+      "user": {
+        "login": "GustavoBC2024"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 22,
       "title": "[E3] Dificuldade de encontrar usuários para testar o MVP",
