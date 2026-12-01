@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T13:33:42.342Z",
-  "total": 13,
+  "updatedAt": "2026-12-01T13:38:59.823Z",
+  "total": 14,
   "issues": [
+    {
+      "number": 16,
+      "title": "[E1] Dificuldade na atualização e personalização do portfólio dos profissio",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nDificuldade na atualização e personalização do portfólio dos profissionais.\n\n### Causa e consequência\n\nFalhas na validação ou no armazenamento das informações adicionadas pelos profissionais. Pode ocasionar portfólios incompletos, perda de informações ou dificuldade na apresentação das especializações e experiências.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é de 30%, pois a funcionalidade envolve operações de cadastro e edição de informações, que podem apresentar erros de preenchimento ou armazenamento, embora sejam operações comuns no sistema. O impacto é considerado moderado, pois a ausência de informações no portfólio pode prejudicar a apresentação dos profissionais e reduzir suas oportunidades de contratação, mas não impede diretamente o funcionamento das demais funcionalidades. Dessa forma, o nível de risco é classificado como médio.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar validações nos campos de preenchimento, testar a inclusão e edição das informações e garantir que os dados do portfólio sejam salvos e exibidos corretamente.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end e Front-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/16",
+      "created_at": "2026-12-01T13:38:41Z",
+      "updated_at": "2026-12-01T13:38:41Z",
+      "user": {
+        "login": "MVinicios-dev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 15,
       "title": "[E1] Falha na atualização do status dos serviços pelos profissionais.",
