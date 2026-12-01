@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T16:28:58.925Z",
-  "total": 22,
+  "updatedAt": "2026-12-01T16:56:34.928Z",
+  "total": 23,
   "issues": [
+    {
+      "number": 25,
+      "title": "[E3]",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nInstabilidade e imprevisibilidade de APIs externas de IA\n\n### Causa e consequência\n\nA integração com serviços externos de IA expõe o sistema a cobranças por uso, quedas de disponibilidade e variações nas respostas, podendo gerar falhas na interface, elevar custos e comprometer a padronização das avaliações.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO levantamento com usuários apontou demanda por recursos inteligentes, mas depender de modelos generativos externos conflita com o requisito de consistência nas avaliações (RNF06). Como o núcleo do MVP opera de forma autônoma por regras fixas, uma eventual indisponibilidade da IA não impede o uso do sistema, mantendo o impacto em nível moderado.\n\n### Ação preventiva / Resposta ao risco\n\nEstruturar o fluxo principal do MVP sobre regras de negócio determinísticas, restringir a IA a sugestões secundárias e projetar estados de contingência (fallbacks) na interface para ocultar ou contornar falhas da API sem travar o usuário.\n\n### Responsável pelo acompanhamento\n\nFábio Filho",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/25",
+      "created_at": "2026-12-01T16:56:16Z",
+      "updated_at": "2026-12-01T16:56:16Z",
+      "user": {
+        "login": "Fabiocb1304"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 24,
       "title": "[E3] - Adição de R7 - Comprometimento da segurança dos dados ou descumprimento das disposições da Lei Geral de Proteção de Dados (LGPD).",
