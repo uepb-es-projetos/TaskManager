@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:28:16.810Z",
-  "total": 32,
+  "updatedAt": "2026-12-01T22:29:23.633Z",
+  "total": 33,
   "issues": [
+    {
+      "number": 35,
+      "title": "[E4]  Implementar Front",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nO frontend do site pode não ser implementado\n\n### Causa e consequência\n\nFalta de tempo, os usuario podem acabar ficando com uma interface mais estatica e menos intuitiva\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nNão temos pessoas especializadas com o frontend, a interface é uma parte importante para a navegação do usuario dentro do sistema\n\n### Ação preventiva / Resposta ao risco\n\nEstudar como melhorar a experiencia do usuario dentro do sistema e usar IA para agilizar o desenvolvimento\n\n### Responsável pelo acompanhamento\n\nAmanda e Lewis",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/35",
+      "created_at": "2026-12-01T22:29:01Z",
+      "updated_at": "2026-12-01T22:29:01Z",
+      "user": {
+        "login": "Hudsonc13"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 34,
       "title": "R23 — Cobertura insuficiente de testes do sistema",
