@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T21:31:12.938Z",
-  "total": 24,
+  "updatedAt": "2026-12-01T21:57:30.563Z",
+  "total": 25,
   "issues": [
+    {
+      "number": 27,
+      "title": "[R16]",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nPerda das informações de clientes, profissionais e serviços cadastrados.\n\n### Causa e consequência\n\nFalhas no banco de dados ou ausência de mecanismos de backup podem ocasionar a perda de informações importantes, prejudicando o funcionamento da aplicação.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEsse risco foi escolhido porque a perda de informações pode comprometer o funcionamento da plataforma, fazendo com que clientes e profissionais precisem realizar novamente seus cadastros ou percam informações sobre serviços solicitados.\n\n### Ação preventiva / Resposta ao risco\n\nRealizar backups periódicos do banco de dados e testar os procedimentos de recuperação das informações.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/27",
+      "created_at": "2026-12-01T21:57:11Z",
+      "updated_at": "2026-12-01T21:57:11Z",
+      "user": {
+        "login": "stephanyg-lang"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 26,
       "title": "[R16]",
