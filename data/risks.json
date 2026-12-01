@@ -1,8 +1,36 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:34:10.413Z",
-  "total": 9,
+  "updatedAt": "2026-12-01T12:37:53.203Z",
+  "total": 11,
   "issues": [
+    {
+      "number": 13,
+      "title": "[E1] Vazamento de dados pessoais de clientes e profissionais cadastrados na",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nVazamento de dados pessoais de clientes e profissionais cadastrados na plataforma.\n\n### Causa e consequência\n\nFalhas de segurança na aplicação ou no banco de dados podem permitir o acesso não autorizado a informações pessoais, como telefone, endereço e dados cadastrais, comprometendo a privacidade e a confiança dos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nOs dados dos usuários devem ser mantidos sigilosos, e em caso de invasão ou instabilidade do sistema os prejuízos podem comprometer a segurança dos usuários, a credibilidade da plataforma e até sua continuidade.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar criptografia, autenticação segura, controle de acesso ao banco de dados e realizar testes periódicos de segurança.\n\n### Responsável pelo acompanhamento\n\nDesenvolvimento Backend.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/13",
+      "created_at": "2026-12-01T12:37:39Z",
+      "updated_at": "2026-12-01T12:37:39Z",
+      "user": {
+        "login": "lorydc"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "[E1] Falha no controle do prazo máximo de 24 horas para resposta às solicitação",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalha no controle do prazo máximo de 24 horas para resposta às solicitações.\n\n### Causa e consequência\n\nErros na implementação do controle de tempo. Solicitações podem permanecer pendentes além do prazo estabelecido, se as solicitações são feitas em dias úteis, se contabiliza finais de semanas e feriados. Além do horário ser muito longo para serviços emergenciais, que necessitam de uma resposta rápida do prestados.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO prazo de 24 horas é uma regra de negócio do sistema. Seu funcionamento incorreto pode comprometer o controle das solicitações e a organização dos atendimentos.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar e testar o controle de prazo considerando diferentes horários de envio e resposta, avaliando o nivl de necessidade, deixar abas explicativas de como funciona esse prazo de aceitação.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor UX/UI e back-end",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/12",
+      "created_at": "2026-12-01T12:37:34Z",
+      "updated_at": "2026-12-01T12:37:34Z",
+      "user": {
+        "login": "qamelia-web"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 11,
       "title": "[E1] Falta de alinhamento entre cliente e profissional",
