@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:31:31.612Z",
-  "total": 8,
+  "updatedAt": "2026-12-01T12:34:10.413Z",
+  "total": 9,
   "issues": [
+    {
+      "number": 11,
+      "title": "[E1] Falta de alinhamento entre cliente e profissional",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalta de alinhamento entre cliente e profissional\n\n### Causa e consequência\n\nInformações incompletas sobre o serviço solicitado, valores ou horários podem gerar desentendimentos, cancelamentos e insatisfação entre os usuários.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nOs serviços devem ser específicos e descritivos para que não haja  dificuldade de entendimento por parte do cliente e do profissional, tudo deve ser bem descrito e especificado.\n\n### Ação preventiva / Resposta ao risco\n\nDisponibilizar campos detalhados para descrição dos serviços e permitir que cliente e profissional conversem antes da confirmação.\n\n### Responsável pelo acompanhamento\n\nRequisitos e UX.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/11",
+      "created_at": "2026-12-01T12:33:53Z",
+      "updated_at": "2026-12-01T12:33:53Z",
+      "user": {
+        "login": "lorydc"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 10,
       "title": "[E1] Falha no envio de notificações",
