@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T13:41:05.130Z",
-  "total": 15,
+  "updatedAt": "2026-12-01T13:43:33.298Z",
+  "total": 16,
   "issues": [
+    {
+      "number": 18,
+      "title": "[E3] Escopo crescer além do MVP",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nEscopo crescer além do MVP\n\n### Causa e consequência\n\nPedidos surgidos nas entrevistas (currículos, IA, prévia para Instagram) entram no desenvolvimento e atrasam a entrega das funções principais.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nAs entrevistas de validação trouxeram vários pedidos fora do escopo atual, como recebimento de currículos, IA e prévia para Instagram. A probabilidade é alta porque essas ideias já existem e são atrativas, e o impacto é alto porque desviariam o tempo das funções principais do MVP.\n\n### Ação preventiva / Resposta ao risco\n\nCongelar o escopo do MVP; ideias novas entram no backlog com prioridade baixa e só são avaliadas após a entrega.\n\n### Responsável pelo acompanhamento\n\nThadeu Alves Lima (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/18",
+      "created_at": "2026-12-01T13:43:11Z",
+      "updated_at": "2026-12-01T13:43:11Z",
+      "user": {
+        "login": "thadeu-alves"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 17,
       "title": "[E1] Erro na definição ou aplicação das taxas de deslocamento por município",
