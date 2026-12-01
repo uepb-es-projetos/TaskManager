@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:04:42.421Z",
-  "total": 28,
+  "updatedAt": "2026-12-01T22:21:01.742Z",
+  "total": 29,
   "issues": [
+    {
+      "number": 31,
+      "title": "R20 - Alterações frequentes nos requisitos do sistema",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nAlterações frequentes nos requisitos do sistema durante o desenvolvimento.\n\n### Causa e consequência\n\nMudanças nas necessidades do projeto durante o desenvolvimento podem exigir retrabalho, modificar funcionalidades já implementadas e comprometer o planejamento e os prazos de entrega.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nDurante o desenvolvimento, podem surgir novas necessidades ou mudanças nos requisitos inicialmente definidos. Essas alterações podem comprometer funcionalidades importantes e causar atrasos nas entregas do projeto.\n\n### Ação preventiva / Resposta ao risco\n\nEstabelecer requisitos bem definidos, documentar as alterações solicitadas e avaliar seus impactos antes de implementar.\n\n### Responsável pelo acompanhamento\n\nIntegrante responsável pela análise de requisitos",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/31",
+      "created_at": "2026-12-01T22:20:42Z",
+      "updated_at": "2026-12-01T22:20:42Z",
+      "user": {
+        "login": "Lukayuri12"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 30,
       "title": "[R19]",
