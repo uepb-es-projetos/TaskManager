@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:28:20.371Z",
-  "total": 7,
+  "updatedAt": "2026-12-01T12:31:31.612Z",
+  "total": 8,
   "issues": [
+    {
+      "number": 10,
+      "title": "[E1] Falha no envio de notificações",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalha no envio de notificações\n\n### Causa e consequência\n\nProblemas no serviço de notificações podem impedir que os usuários recebam avisos sobre novas solicitações, mensagens ou alterações nos agendamentos.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\né importante que os clientes sejam notificados pelo aplicativo para que saibam atualizações de seus serviços\n\n### Ação preventiva / Resposta ao risco\n\nTestar os mecanismos de notificação e implementar alternativas para consultar atualizações diretamente na plataforma.\n\n### Responsável pelo acompanhamento\n\nDesenvolvimento",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/10",
+      "created_at": "2026-12-01T12:31:17Z",
+      "updated_at": "2026-12-01T12:31:17Z",
+      "user": {
+        "login": "lorydc"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 9,
       "title": "[E1] Falha no envio e recebimento de mensagens",
