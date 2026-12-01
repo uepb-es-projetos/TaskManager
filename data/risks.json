@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T13:43:33.298Z",
-  "total": 16,
+  "updatedAt": "2026-12-01T13:44:49.808Z",
+  "total": 17,
   "issues": [
+    {
+      "number": 19,
+      "title": "[E3] Falta de tempo da equipe",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nFalta de tempo da equipe\n\n### Causa e consequência\n\nOutras disciplinas, provas e feriados reduzem as horas dedicadas ao projeto e causam atraso nas entregas.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe já sentiu essa limitação na Unidade 1, com prazos curtos entre as entregas, e na Unidade 2 o desenvolvimento divide espaço com outras disciplinas e com o fim do semestre. Sem tempo, nenhuma outra entrega acontece, por isso o impacto é alto.\n\n### Ação preventiva / Resposta ao risco\n\nDividir o trabalho em tarefas pequenas no Kanban, com responsável e prazo, e reservar folga antes de cada entrega.\n\n### Responsável pelo acompanhamento\n\nThadeu Alves Lima (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/19",
+      "created_at": "2026-12-01T13:44:35Z",
+      "updated_at": "2026-12-01T13:44:35Z",
+      "user": {
+        "login": "thadeu-alves"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 18,
       "title": "[E3] Escopo crescer além do MVP",
