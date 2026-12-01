@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:36:54.391Z",
-  "total": 36,
+  "updatedAt": "2026-12-01T22:46:31.747Z",
+  "total": 37,
   "issues": [
+    {
+      "number": 39,
+      "title": "Player de video",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nDificuldade para integrar api do youtube e ajustar frontend para disponibilizar os videos\n\n### Causa e consequência\n\nUsuarios vão ter acesso aos video de forma externa\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nNão sabemos os limites das integrações com o youtube (50%); É uma das funções core do sistema\n\n### Ação preventiva / Resposta ao risco\n\nAvaliar a integração e usar IA como auxilio\n\n### Responsável pelo acompanhamento\n\nFrontend e Backend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/39",
+      "created_at": "2026-12-01T22:46:16Z",
+      "updated_at": "2026-12-01T22:46:16Z",
+      "user": {
+        "login": "Hudsonc13"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 38,
       "title": "Importar curriculo",
