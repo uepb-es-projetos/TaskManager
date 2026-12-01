@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:30:26.328Z",
-  "total": 34,
+  "updatedAt": "2026-12-01T22:32:13.604Z",
+  "total": 35,
   "issues": [
+    {
+      "number": 37,
+      "title": "R25 — Ausência de documentação técnica do sistema",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nAusência ou insuficiência de documentação técnica do sistema.\n\n### Causa e consequência\n\nA falta de documentação sobre a estrutura e o funcionamento do software pode dificultar futuras manutenções, correções e atualizações, tornando mais complexo o entendimento do sistema pelos integrantes da equipe.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nDurante o desenvolvimento, a equipe pode priorizar a implementação das funcionalidades e deixar a documentação em segundo plano. Isso pode dificultar futuras manutenções e gerar retrabalho.\n\n### Ação preventiva / Resposta ao risco\n\nProduzir documentação técnica durante o desenvolvimento, registrando a estrutura do sistema, suas funcionalidades e as principais decisões de implementação.\n\n### Responsável pelo acompanhamento\n\nIntegrante responsável pela documentação.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/37",
+      "created_at": "2026-12-01T22:31:57Z",
+      "updated_at": "2026-12-01T22:31:57Z",
+      "user": {
+        "login": "Lukayuri12"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 36,
       "title": "R24 — Falhas no processo de implantação do sistema",
