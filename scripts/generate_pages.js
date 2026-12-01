@@ -58,77 +58,72 @@ const REPO_CONFIG = {
   "examples": {
     "E1": [
       {
-        "code": "R1",
+        "code": "EX1",
         "teamKey": "E1",
-        "risco": "Dificuldade para integrar a API de mapas e localização",
-        "causaConsequencia": "A equipe ainda não usou a biblioteca de mapas. Isso pode impedir a busca de serviços por proximidade.",
+        "risco": "Atraso para integrar a busca de prestadores por cidade/bairro entre front-end e back-end",
+        "causaConsequencia": "Mudanças nos nomes dos campos retornados pela API podem quebrar os filtros de serviços na tela principal.",
         "probabilidade": "50%",
-        "impacto": "Alto",
-        "nivel": "Alto",
-        "resposta": "Testar a API logo na primeira semana e tirar dúvidas com a documentação oficial.",
-        "responsavel": "Desenvolvedor Front-end",
-        "isExample": true,
-        "createdAt": "2026-11-25T10:00:00Z"
+        "impacto": "Moderado",
+        "nivel": "Médio",
+        "resposta": "Combinar o formato exato dos dados entre front e back antes de codificar e testar juntos a listagem.",
+        "responsavel": "Amélia Queiroes (PO) e equipe de desenvolvimento",
+        "isExample": true
       }
     ],
     "E2": [
       {
-        "code": "R1",
+        "code": "EX1",
         "teamKey": "E2",
-        "risco": "Problemas na criação do login e níveis de acesso",
-        "causaConsequencia": "Pouca experiência com autenticação de usuários. Pode deixar o sistema vulnerável ou atrasar as telas principais.",
+        "risco": "Dificuldade da equipe para implementar a tela de login e controle de acesso",
+        "causaConsequencia": "Pouca prática com autenticação pode atrasar o cadastro de candidatos e empresas ou deixar rotas desprotegidas.",
         "probabilidade": "70%",
         "impacto": "Alto",
         "nivel": "Alto",
-        "resposta": "Escolher uma biblioteca pronta de login e implementar essa parte primeiro.",
-        "responsavel": "Desenvolvedor Back-end",
-        "isExample": true,
-        "createdAt": "2026-11-25T10:00:00Z"
+        "resposta": "Usar uma biblioteca pronta de autenticação logo no início do projeto e testar o fluxo com o QA antes das demais telas.",
+        "responsavel": "Alice Germano e Giovanni Miguel (QA)",
+        "isExample": true
       }
     ],
     "E3": [
       {
-        "code": "R1",
+        "code": "EX1",
         "teamKey": "E3",
-        "risco": "Dúvidas na modelagem do banco de dados das vagas",
-        "causaConsequencia": "Incerteza em como relacionar candidatos, empresas e vagas. Pode gerar retrabalho nas tabelas do banco.",
+        "risco": "Retrabalho no banco de dados após mudanças nos requisitos das vagas",
+        "causaConsequencia": "Se surgirem novos campos obrigatórios para as vagas durante o semestre, será preciso alterar tabelas e formulários já prontos.",
         "probabilidade": "50%",
         "impacto": "Moderado",
         "nivel": "Médio",
-        "resposta": "Revisar o diagrama do banco com a professora antes de começar a criar as tabelas.",
-        "responsavel": "Responsável pelo Banco",
-        "isExample": true,
-        "createdAt": "2026-11-25T10:00:00Z"
+        "resposta": "Fechar o modelo inicial do banco de dados logo nas primeiras semanas e validar os campos das vagas com a equipe.",
+        "responsavel": "Thadeu Alves (PO) e Júlio César (Qualidade)",
+        "isExample": true
       }
     ],
     "E4": [
       {
-        "code": "R1",
+        "code": "EX1",
         "teamKey": "E4",
-        "risco": "Telas e formulários desconfigurados no celular",
-        "causaConsequencia": "Formulários de cadastro longos podem ficar ruins de preencher em telas pequenas de celular.",
+        "risco": "Layout do formulário de inscrição quebrar na tela do celular durante a apresentação",
+        "causaConsequencia": "Telas testadas apenas no computador costumam ficar desalinhadas ou difíceis de preencher no celular.",
         "probabilidade": "70%",
         "impacto": "Baixo",
         "nivel": "Médio",
-        "resposta": "Desenvolver pensando primeiro na tela do celular e usar componentes prontos de interface.",
-        "responsavel": "Desenvolvedor Front-end",
-        "isExample": true,
-        "createdAt": "2026-11-25T10:00:00Z"
+        "resposta": "Testar as telas no modo responsivo do navegador e no celular antes de concluir cada tarefa.",
+        "responsavel": "Hudson Clementino (UX)",
+        "isExample": true
       }
     ],
     "E5": [
       {
-        "code": "R1",
+        "code": "EX1",
         "teamKey": "E5",
-        "risco": "Baixa adesão inicial de empresas parceiras com vagas de tecnologia",
-        "causaConsequencia": "Estudantes não encontrarem projetos práticos suficientes cadastrados na plataforma.",
+        "risco": "Sistema ficar sem vagas de exemplo cadastradas para demonstrar os filtros na entrega",
+        "causaConsequencia": "Focar só no código e deixar o cadastro de dados para a véspera pode atrapalhar a demonstração da busca funcionando.",
         "probabilidade": "50%",
-        "impacto": "Alto",
-        "nivel": "Alto",
-        "resposta": "Cadastrar projetos pilotos da própria universidade e parcerias acadêmicas antes do lançamento.",
-        "responsavel": "Product Owner",
-        "isExample": true,
-        "createdAt": "2026-11-25T10:00:00Z"
+        "impacto": "Moderado",
+        "nivel": "Médio",
+        "resposta": "Criar um conjunto simples de vagas fictícias no banco para testar os filtros de estágio desde a primeira entrega.",
+        "responsavel": "Pedro Henrique (PO) e Luis Eduardo (Doc)",
+        "isExample": true
       }
     ]
   }
