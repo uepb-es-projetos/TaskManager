@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:23:36.040Z",
-  "total": 30,
+  "updatedAt": "2026-12-01T22:25:55.196Z",
+  "total": 31,
   "issues": [
+    {
+      "number": 33,
+      "title": "R22 — Indisponibilidade do ambiente de desenvolvimento",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nIndisponibilidade do ambiente de desenvolvimento.\n\n### Causa e consequência\n\nProblemas nas ferramentas ou nos ambientes utilizados pela equipe podem interromper temporariamente as atividades de desenvolvimento, dificultando a continuidade das tarefas planejadas.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA equipe utiliza ferramentas específicas para desenvolver o sistema, podendo ocorrer problemas ocasionais de acesso ou funcionamento. Caso aconteçam, essas falhas podem interromper atividades e provocar atrasos temporários.\n\n### Ação preventiva / Resposta ao risco\n\nVerificar periodicamente as ferramentas utilizadas, manter alternativas de trabalho e organizar os ambientes de desenvolvimento para reduzir interrupções.\n\n### Responsável pelo acompanhamento\n\nIntegrante responsável pelo ambiente de desenvolvimento.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/33",
+      "created_at": "2026-12-01T22:25:37Z",
+      "updated_at": "2026-12-01T22:25:37Z",
+      "user": {
+        "login": "Lukayuri12"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 32,
       "title": "R21 — Conflitos na integração do código-fonte",
