@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:05:43.324Z",
-  "total": 4,
+  "updatedAt": "2026-12-01T12:17:18.439Z",
+  "total": 5,
   "issues": [
+    {
+      "number": 6,
+      "title": "[E1] Atraso no desenvolvimento das funcionalidades",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nAtraso no desenvolvimento das funcionalidades\n\n### Causa e consequência\n\nA quantidade de funcionalidades planejadas pode ultrapassar o tempo disponível para desenvolvimento, comprometendo as entregas previstas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nExistem muitas funcionalidades a serem desenvolvidas durante este projeto do sertão ágil\n\n### Ação preventiva / Resposta ao risco\n\nOrganizar as tarefas por prioridade, estabelecer prazos realistas e acompanhar o andamento das atividades.\n\n### Responsável pelo acompanhamento\n\nProduct Owner - integrante responsável pelo acompanhamento das entregas.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/6",
+      "created_at": "2026-12-01T12:17:02Z",
+      "updated_at": "2026-12-01T12:17:02Z",
+      "user": {
+        "login": "lorydc"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 5,
       "title": "[E3] Falha no cadastro de serviços oferecidos pelos profissionais",
