@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:29:23.633Z",
-  "total": 33,
+  "updatedAt": "2026-12-01T22:30:26.328Z",
+  "total": 34,
   "issues": [
+    {
+      "number": 36,
+      "title": "R24 — Falhas no processo de implantação do sistema",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalhas no processo de implantação e disponibilização do sistema.\n\n### Causa e consequência\n\nConfigurações incorretas durante a disponibilização da aplicação podem impedir seu funcionamento adequado no ambiente de produção, comprometendo o acesso e a utilização do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO processo de implantação pode apresentar problemas relacionados às configurações do ambiente ou à disponibilização dos arquivos. Caso ocorram, podem impedir o acesso dos usuários à aplicação.\n\n### Ação preventiva / Resposta ao risco\n\nRealizar testes em ambiente de homologação, revisar as configurações e estabelecer procedimentos padronizados para a implantação do sistema.\n\n### Responsável pelo acompanhamento\n\nIntegrante responsável pela implantação.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/36",
+      "created_at": "2026-12-01T22:30:09Z",
+      "updated_at": "2026-12-01T22:30:09Z",
+      "user": {
+        "login": "Lukayuri12"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 35,
       "title": "[E4]  Implementar Front",
