@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T16:16:53.050Z",
-  "total": 21,
+  "updatedAt": "2026-12-01T16:28:58.925Z",
+  "total": 22,
   "issues": [
+    {
+      "number": 24,
+      "title": "[E3] - Adição de R7 - Comprometimento da segurança dos dados ou descumprimento das disposições da Lei Geral de Proteção de Dados (LGPD).",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nComprometimento da segurança dos dados ou descumprimento das disposições da Lei Geral de Proteção de Dados (LGPD).\n\n### Causa e consequência\n\nA salvaguarda insuficiente das informações cadastradas pelas empresas pode motivar sanções e questionamentos de ordem legal, além de comprometer a credibilidade do sistema e fragilizar a confiança depositada pelos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema mantém sob sua guarda dados de empresas e de vagas, e o requisito RNF05 determina a plena conformidade com a LGPD. A probabilidade é considerada reduzida, em razão dos tipos de dados gerênciados. Contudo, o impacto é elevado, visto que eventuais falhas acarretariam implicações jurídicas e abalariam a confiança dos usuários na plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nAdotar o princípio da minimização, coletando exclusivamente os dados indispensáveis ao funcionamento do sistema, exigir autenticação como condição de acesso, empregar o protocolo HTTPS para assegurar a proteção das informações em trânsito, e incluir termo de consentimento no ato do cadastro, garantindo transparência quanto ao tratamento dos dados.\n\n### Responsável pelo acompanhamento\n\nGustavo Benjamin Carreiro (Qualidade e Doc)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/24",
+      "created_at": "2026-12-01T16:28:42Z",
+      "updated_at": "2026-12-01T16:28:42Z",
+      "user": {
+        "login": "GustavoBC2024"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 23,
       "title": "[E3] - adição de R06 - Dados insuficientes sobre salários para a região de Patos.",
