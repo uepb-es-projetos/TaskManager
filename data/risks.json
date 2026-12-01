@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T03:49:33.739Z",
-  "total": 2,
+  "updatedAt": "2026-12-01T12:00:49.181Z",
+  "total": 3,
   "issues": [
+    {
+      "number": 4,
+      "title": "[E2] Conflito de horários na agenda dos profissionais",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nConflito de horários na agenda dos profissionais\n\n### Causa e consequência\n\nAusência de validação da disponibilidade ao registrar novos atendimentos. Pode ocasionar agendamentos incompatíveis.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA agenda precisa representar corretamente os compromissos dos profissionais. Conflitos podem prejudicar a organização e a realização dos serviços.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar verificações de disponibilidade e testar o registro de atendimentos em horários coincidentes.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/4",
+      "created_at": "2026-12-01T12:00:33Z",
+      "updated_at": "2026-12-01T12:00:33Z",
+      "user": {
+        "login": "qamelia-web"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 3,
       "title": "[E1]",
