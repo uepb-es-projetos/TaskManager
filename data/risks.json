@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:17:18.439Z",
-  "total": 5,
+  "updatedAt": "2026-12-01T12:21:46.249Z",
+  "total": 6,
   "issues": [
+    {
+      "number": 7,
+      "title": "[E4] Falha na edição ou exclusão dos serviços cadastrados.",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalha na edição ou exclusão dos serviços cadastrados.\n\n### Causa e consequência\n\nErros na identificação dos registros ou na atualização das informações armazenadas. Profissionais podem não conseguir manter seus serviços atualizados.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA edição e a exclusão são importantes para manter as informações dos serviços atualizadas. Problemas podem deixar ofertas desatualizadas disponíveis na plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nDefinir regras para edição e exclusão e testar as operações com diferentes registros.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/7",
+      "created_at": "2026-12-01T12:21:32Z",
+      "updated_at": "2026-12-01T12:21:32Z",
+      "user": {
+        "login": "qamelia-web"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 6,
       "title": "[E1] Atraso no desenvolvimento das funcionalidades",
