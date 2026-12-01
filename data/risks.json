@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T12:38:22.025Z",
-  "total": 11,
+  "updatedAt": "2026-12-01T12:42:20.788Z",
+  "total": 12,
   "issues": [
+    {
+      "number": 14,
+      "title": "[E11] Falha no processo de autenticação dos profissionais",
+      "body": "### Equipe\n\nE1\n\n### Risco (O que pode dar errado)\n\nFalha no processo de autenticação dos profissionais\n\n### Causa e consequência\n\nErros na validação de e-mail, telefone ou senha. Pode impedir o acesso dos profissionais às suas contas.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nA autenticação é necessária para acessar as funcionalidades do aplicativo. Problemas nesse processo podem impedir completamente a utilização do sistema pelos profissionais afetados.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar validações de credenciais e realizar testes com dados válidos e inválidos.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Back-end.",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/14",
+      "created_at": "2026-12-01T12:42:05Z",
+      "updated_at": "2026-12-01T12:42:05Z",
+      "user": {
+        "login": "qamelia-web"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 13,
       "title": "[E1] Vazamento de dados pessoais de clientes e profissionais cadastrados na",
