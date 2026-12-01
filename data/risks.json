@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-01T22:32:13.604Z",
-  "total": 35,
+  "updatedAt": "2026-12-01T22:36:54.391Z",
+  "total": 36,
   "issues": [
+    {
+      "number": 38,
+      "title": "Importar curriculo",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nA funcionalidade de importar um currilo de fontes diferentes pode não ser implementada\n\n### Causa e consequência\n\nUsuario não vão conseguir importar curriculos para dentro do formato trabalhado dentro do sistema\n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nÉ uma funcionalidade mais complicada de se implementar, exigiria mais tempo, vamos focar no core (90); É algo sem muita utilidade de inicio (Baixo)\n\n### Ação preventiva / Resposta ao risco\n\nAgilizar com o uso da IA (pode sair cagada)\n\n### Responsável pelo acompanhamento\n\nBackend e Fullstack",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/38",
+      "created_at": "2026-12-01T22:36:35Z",
+      "updated_at": "2026-12-01T22:36:35Z",
+      "user": {
+        "login": "Hudsonc13"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 37,
       "title": "R25 — Ausência de documentação técnica do sistema",
