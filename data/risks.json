@@ -1,8 +1,32 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:02:52.352Z",
-  "total": 39,
+  "updatedAt": "2026-12-02T02:05:25.886Z",
+  "total": 41,
   "issues": [
+    {
+      "number": 43,
+      "title": "[E2] A hospedagem gratuita não manter o WAHA e o backend ligados o tempo todo",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA hospedagem gratuita não manter o WAHA e o backend ligados o tempo todo.\n\n### Causa e consequência\n\nOs planos gratuitos costumam desligar o serviço quando não há acesso e limitam memória e horas de uso, enquanto o WAHA precisa de uma sessão sempre ativa. O bot pode ficar fora do ar ou demorar a responder, inclusive na apresentação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nOs limites dos planos gratuitos são conhecidos, e a equipe ainda não testou o WAHA neles (50%). Sem o servidor ligado, o sistema e o bot ficam indisponíveis (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: testar a hospedagem gratuita na primeira semana, separar o WAHA do backend se for preciso, usar um serviço de monitoramento para manter os serviços ativos e ligar tudo com antecedência no dia da apresentação.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/43",
+      "created_at": "2026-12-02T02:05:16Z",
+      "updated_at": "2026-12-02T02:05:16Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 42,
+      "title": "[E2] O número do WhatsApp usado pelo sistema ser bloqueado ou o WAHA parar de funcionar",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO número do WhatsApp usado pelo sistema ser bloqueado ou o WAHA parar de funcionar.\n\n### Causa e consequência\n\nO WAHA não é uma API oficial do WhatsApp e funciona imitando o WhatsApp Web. O WhatsApp pode bloquear o número ou mudar algo que quebre a integração, e então a busca e a candidatura pela conversa param de funcionar.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA ferramenta depende de um serviço externo que não é oficial e pode mudar sem aviso (50%). A conversa e o áudio são funcionalidades de prioridade Alta do MVP (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: usar um número exclusivo para o projeto, evitar o envio de mensagens em massa, manter o formulário do site como forma principal de candidatura e ter um número reserva para a apresentação.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/42",
+      "created_at": "2026-12-02T02:05:11Z",
+      "updated_at": "2026-12-02T02:05:11Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 41,
       "title": "[E2] O escopo do MVP não caber nas três semanas disponíveis até a entrega",
