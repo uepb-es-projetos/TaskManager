@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T04:22:30.451Z",
-  "total": 81,
+  "updatedAt": "2026-12-02T13:01:23.237Z",
+  "total": 82,
   "issues": [
+    {
+      "number": 84,
+      "title": "[R05] — Avaliação automática apontar erros incorretos",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nA avaliação automática da vaga identificar problemas incorretamente ou deixar de detectar falhas importantes.\n\n### Causa e consequência\n\nA utilização de critérios e listas de termos incompletas na avaliação baseada em regras pode gerar alertas falsos ou deixar passar problemas relacionados à clareza, aos requisitos e à linguagem inclusiva. Isso pode comprometer a confiabilidade da nota e a confiança dos usuários no VagaCerta.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA avaliação automática é uma das principais funcionalidades do VagaCerta. Como o MVP utiliza regras determinísticas, existe a possibilidade de os critérios iniciais não contemplarem todas as situações. O impacto é moderado porque os problemas podem ser corrigidos por meio de testes e atualizações, mas erros frequentes podem comprometer a credibilidade do sistema.\n\n### Ação preventiva / Resposta ao risco\n\nCriar casos de teste utilizando vagas reais e fictícias, contemplando problemas como ausência de salário, jornada indefinida, requisitos excessivos e termos discriminatórios. Manter os critérios e a lista de termos editáveis, permitindo atualizações sem alterações no código (RNF07).\n\n### Responsável pelo acompanhamento\n\nJulio Cesar (Qualidade e Documentação)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/84",
+      "created_at": "2026-12-02T13:01:06Z",
+      "updated_at": "2026-12-02T13:01:06Z",
+      "user": {
+        "login": "Julio-Cesar10"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 83,
       "title": "R10",
