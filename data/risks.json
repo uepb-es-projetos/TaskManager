@@ -1,8 +1,80 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:05:25.886Z",
-  "total": 41,
+  "updatedAt": "2026-12-02T02:05:55.395Z",
+  "total": 47,
   "issues": [
+    {
+      "number": 49,
+      "title": "[E2] As sugestões recebidas na validação do protótipo aumentarem o escopo",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nAs sugestões recebidas na validação do protótipo aumentarem o escopo.\n\n### Causa e consequência\n\nNa validação, surgiram pedidos como busca por texto, currículo salvo, favoritos e notificações. Se forem incluídos no MVP, tiram tempo das funcionalidades principais.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nAs sugestões são úteis e tentam a equipe a incluí-las (50%). Atrasam as funcionalidades principais e geram retrabalho (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nEvitar: registrar as sugestões como melhorias futuras e só incluí-las no MVP com aprovação dos POs, depois que o fluxo básico estiver pronto.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/49",
+      "created_at": "2026-12-02T02:05:47Z",
+      "updated_at": "2026-12-02T02:05:47Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 48,
+      "title": "[E2] Fazer as versões para celular e para computador dobrar o trabalho no frontend",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nFazer as versões para celular e para computador dobrar o trabalho no frontend.\n\n### Causa e consequência\n\nO protótipo tem só telas de celular, e a versão para computador ainda não foi desenhada. Adaptar todas as telas aos dois tamanhos aumenta o trabalho no frontend e pode atrasar outras funcionalidades.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nAs telas para computador não existem e precisam ser pensadas durante o desenvolvimento (50%). Gera retrabalho, mas não impede o funcionamento (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: usar layout responsivo desde o começo, com uma biblioteca de componentes que se adapte aos dois tamanhos, partindo das telas do celular e ajustando só a disposição para o computador.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/48",
+      "created_at": "2026-12-02T02:05:42Z",
+      "updated_at": "2026-12-02T02:05:42Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 47,
+      "title": "[E2] Os três perfis de acesso (candidato, anunciante e administrador) apresentarem falhas de permissão",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs três perfis de acesso (candidato, anunciante e administrador) apresentarem falhas de permissão.\n\n### Causa e consequência\n\nCada perfil tem regras diferentes; por exemplo, o administrador revisa as vagas, mas não publica vagas nem vê o conteúdo das candidaturas. Uma falha pode deixar um usuário ver ou alterar dados que não deveria.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe domina login, mas as regras de cada perfil são específicas (30%). Uma falha de permissão expõe dados pessoais e compromete uma parte essencial do sistema (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: listar as permissões de cada perfil antes de programar, verificar a permissão no backend em todas as rotas e testar cada perfil tentando acessar as telas dos outros.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/47",
+      "created_at": "2026-12-02T02:05:37Z",
+      "updated_at": "2026-12-02T02:05:37Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 46,
+      "title": "[E2] A integração entre o frontend, o backend e o bot ficar para o fim do prazo e falhar",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA integração entre o frontend, o backend e o bot ficar para o fim do prazo e falhar.\n\n### Causa e consequência\n\nAs três partes serão feitas em paralelo por pessoas diferentes. Se forem ligadas só no fim, diferenças nos dados e nas rotas podem impedir o sistema de funcionar na entrega.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ comum em equipes que trabalham em paralelo com prazo curto (50%). Sem integração, o sistema não funciona como um todo (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: definir as rotas e os formatos de dados da API antes de começar, integrar as partes a cada funcionalidade pronta e manter uma versão funcionando no ar desde a primeira semana.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/46",
+      "created_at": "2026-12-02T02:05:32Z",
+      "updated_at": "2026-12-02T02:05:32Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 45,
+      "title": "[E2] A demora para escolher entre FastAPI e NestJS atrasar o início do desenvolvimento",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA demora para escolher entre FastAPI e NestJS atrasar o início do desenvolvimento.\n\n### Causa e consequência\n\nA equipe ainda não decidiu a tecnologia do backend. Enquanto não houver decisão, o banco de dados, as rotas e a integração com o bot não começam, o que atrasa todo o desenvolvimento.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA escolha está em aberto e o prazo é curto (50%). O atraso afeta o início, mas pode ser recuperado se a decisão sair logo (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nEvitar: definir a tecnologia do backend nos primeiros dias de desenvolvimento, com base no que a maioria da equipe já conhece.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/45",
+      "created_at": "2026-12-02T02:05:27Z",
+      "updated_at": "2026-12-02T02:05:27Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 44,
+      "title": "[E2] A transcrição dos áudios errar muito ou ultrapassar o limite do plano gratuito",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA transcrição dos áudios errar muito ou ultrapassar o limite do plano gratuito.\n\n### Causa e consequência\n\nSotaque, ruído e áudios longos reduzem a qualidade da transcrição, e os serviços gratuitos limitam o uso. Os dados da candidatura podem ser preenchidos errados, ou a função de áudio pode parar de funcionar.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nSó um integrante domina a técnica, e a qualidade depende do áudio enviado (50%). O resumo com confirmação permite corrigir os erros, e o formulário continua disponível (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: testar o serviço com áudios reais da região, limitar a duração dos áudios, sempre mostrar o resumo para confirmação e oferecer a digitação como alternativa.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO) e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/44",
+      "created_at": "2026-12-02T02:05:21Z",
+      "updated_at": "2026-12-02T02:05:21Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 43,
       "title": "[E2] A hospedagem gratuita não manter o WAHA e o backend ligados o tempo todo",
