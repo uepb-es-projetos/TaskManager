@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T03:44:01.880Z",
-  "total": 79,
+  "updatedAt": "2026-12-02T03:47:48.920Z",
+  "total": 80,
   "issues": [
+    {
+      "number": 82,
+      "title": "R9",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nO candidato pode não conseguir ver o status e o andamento das suas candidaturas de forma clara.\n\n### Causa e consequência\n\nO acompanhamento depende de a empresa atualizar o status de cada candidato. Se as empresas não atualizarem ou a tela não deixar isso claro, o candidato fica sem saber em que etapa está e pode abandonar a plataforma.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nDepende de as empresas atualizarem os status, algo que não controlamos (50%), mas a funcionalidade tem prioridade média e o sistema funciona sem ela (Baixo).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir poucos status simples (enviada, em análise, aprovada, não selecionada), atualizar automaticamente quando houver ação da empresa e deixar essa funcionalidade para depois do fluxo principal.\n\n### Responsável pelo acompanhamento\n\nBackend e Frontend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/82",
+      "created_at": "2026-12-02T03:47:33Z",
+      "updated_at": "2026-12-02T03:47:33Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 81,
       "title": "R8",
