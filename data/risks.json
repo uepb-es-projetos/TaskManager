@@ -1,8 +1,44 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:09:24.732Z",
-  "total": 73,
+  "updatedAt": "2026-12-02T02:09:57.666Z",
+  "total": 76,
   "issues": [
+    {
+      "number": 78,
+      "title": "[E2] Ninguém manter e moderar o sistema depois do fim da disciplina",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nNinguém manter e moderar o sistema depois do fim da disciplina.\n\n### Causa e consequência\n\nO administrador é a própria equipe, que revisa as vagas e trata as denúncias. Quando a disciplina acabar, a moderação pode parar, e vagas falsas ou vencidas ficam sem controle.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nNão há plano para manter o sistema depois de 22/12 (70%). Sem moderação, o sistema perde a confiança dos usuários (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: definir antes da entrega quem continuará como administrador, automatizar o máximo possível da moderação e, se ninguém assumir, tirar o sistema do ar de forma planejada.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/78",
+      "created_at": "2026-12-02T02:09:32Z",
+      "updated_at": "2026-12-02T02:09:32Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 77,
+      "title": "[E2] Os candidatos terem dificuldade para criar conta e lembrar a senha",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs candidatos terem dificuldade para criar conta e lembrar a senha.\n\n### Causa e consequência\n\nPela RN22, a conta é obrigatória para se candidatar, e parte do público tem pouca familiaridade digital. Quem esquece a senha ou não consegue se cadastrar desiste da candidatura.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nParte do público tem pouca familiaridade digital (50%). Impede alguns candidatos, mas há recuperação de senha (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: permitir o login com código enviado pelo WhatsApp, pedir o mínimo de dados no cadastro e oferecer uma recuperação de senha simples.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/77",
+      "created_at": "2026-12-02T02:09:27Z",
+      "updated_at": "2026-12-02T02:09:27Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 76,
+      "title": "[E2] Denúncias falsas ou contas falsas serem usadas para derrubar vagas de concorrentes",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nDenúncias falsas ou contas falsas serem usadas para derrubar vagas de concorrentes.\n\n### Causa e consequência\n\nPela RN20, três denúncias já suspendem a vaga. Um concorrente pode criar contas para denunciar vagas legítimas, que saem do ar injustamente.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nExige má-fé e várias contas (30%). A vaga pode ser restaurada pela revisão do administrador (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: aceitar denúncias apenas de contas com contato confirmado, limitar o número de denúncias por conta e revisar toda vaga suspensa em até 24 horas.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/76",
+      "created_at": "2026-12-02T02:09:22Z",
+      "updated_at": "2026-12-02T02:09:22Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 75,
       "title": "[E2] Os anunciantes não atualizarem a situação das candidaturas, e o candidato continuar sem retorno",
