@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T03:38:40.059Z",
-  "total": 78,
+  "updatedAt": "2026-12-02T03:44:01.880Z",
+  "total": 79,
   "issues": [
+    {
+      "number": 81,
+      "title": "R8",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nAs informações cadastradas pelas empresas nas vagas podem vir incompletas ou erradas.\n\n### Causa e consequência\n\nSe o cadastro da vaga não exigir campos importantes (requisitos, conteúdos do curso, prazo), as empresas podem publicar vagas pouco claras. Os candidatos podem se candidatar sem entender a vaga e o curso associado ficar sem sentido.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nEmpresas costumam preencher cadastros às pressas e ainda não definimos as validações (50%), e vagas confusas prejudicam a experiência, mas não impedem o uso do sistema (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMarcar os campos essenciais da vaga como obrigatórios, validar os dados no cadastro e mostrar uma prévia da vaga antes da publicação.\n\n### Responsável pelo acompanhamento\n\nBackend e Frontend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/81",
+      "created_at": "2026-12-02T03:43:46Z",
+      "updated_at": "2026-12-02T03:43:46Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 80,
       "title": "R7",
