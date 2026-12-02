@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T03:47:48.920Z",
-  "total": 80,
+  "updatedAt": "2026-12-02T04:22:30.451Z",
+  "total": 81,
   "issues": [
+    {
+      "number": 83,
+      "title": "R10",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nSenhas, chaves de API e dados de acesso podem ser expostos no repositório do GitHub.\n\n### Causa e consequência\n\nAo integrar YouTube, banco de dados e hospedagem, a equipe usa chaves e senhas. Se elas forem enviadas por engano em um commit, qualquer pessoa pode usá-las, o que pode bloquear serviços ou expor dados.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ um erro comum, mas evitável com um cuidado simples (30%), e uma chave exposta pode derrubar o sistema ou vazar dados (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nGuardar chaves em variáveis de ambiente, incluir esse arquivo no .gitignore desde o primeiro commit e revisar o código antes de enviar.\n\n### Responsável pelo acompanhamento\n\nBackend e Fullstack",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/83",
+      "created_at": "2026-12-02T04:22:16Z",
+      "updated_at": "2026-12-02T04:22:16Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 82,
       "title": "R9",
