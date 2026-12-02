@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T01:53:33.490Z",
-  "total": 38,
+  "updatedAt": "2026-12-02T02:02:52.352Z",
+  "total": 39,
   "issues": [
+    {
+      "number": 41,
+      "title": "[E2] O escopo do MVP não caber nas três semanas disponíveis até a entrega",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO escopo do MVP não caber nas três semanas disponíveis até a entrega.\n\n### Causa e consequência\n\nO MVP reúne três perfis de acesso, revisão de vagas, candidatura por conversa e por áudio no WhatsApp e versões para celular e computador, tudo feito do zero. Se não couber no prazo, funcionalidades essenciais podem ficar incompletas na entrega de 22/12.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nHá muitas funcionalidades para cerca de três semanas, perto das festas de fim de ano (70%). Sem as funcionalidades principais, o sistema não pode ser entregue nem apresentado (Muito Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: implementar primeiro o fluxo básico (publicar vaga, buscar e se candidatar pelo formulário) e só depois a conversa e o áudio, revisar o andamento toda semana e cortar o que não couber antes de começar.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/41",
+      "created_at": "2026-12-02T02:02:37Z",
+      "updated_at": "2026-12-02T02:02:37Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 40,
       "title": "R4",
@@ -11,7 +23,7 @@
       "created_at": "2026-12-02T01:53:17Z",
       "updated_at": "2026-12-02T01:53:17Z",
       "user": {
-        "login": "linharesarthur-collab"
+        "login": "arthurfercdze"
       },
       "labels": [
         "risco"
