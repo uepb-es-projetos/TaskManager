@@ -1,8 +1,118 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:06:29.638Z",
-  "total": 53,
+  "updatedAt": "2026-12-02T02:07:05.100Z",
+  "total": 62,
   "issues": [
+    {
+      "number": 64,
+      "title": "[E2] A especificação técnica ficar diferente do sistema construído",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA especificação técnica ficar diferente do sistema construído.\n\n### Causa e consequência\n\nA versão para computador não está documentada, e o RNF03 fala só de smartphone. Mudanças feitas durante o desenvolvimento podem não ser registradas, e o documento deixa de descrever o sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nÉ comum quando o prazo é curto (50%). Afeta a documentação, e não o funcionamento do sistema (Baixo).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: atualizar a especificação ao fim de cada semana com as mudanças feitas e incluir a versão para computador nos requisitos.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/64",
+      "created_at": "2026-12-02T02:06:57Z",
+      "updated_at": "2026-12-02T02:06:57Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 63,
+      "title": "[E2] A versão gratuita do WAHA ter limitações que atrapalhem o projeto",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA versão gratuita do WAHA ter limitações que atrapalhem o projeto.\n\n### Causa e consequência\n\nA versão gratuita pode limitar o número de sessões ou os recursos de mídia, como o recebimento de áudios. Se a limitação atingir uma funcionalidade necessária, o bot fica incompleto.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe vai usar a versão gratuita e ainda não conhece todos os seus limites (30%). A conversa e o áudio são funcionalidades de prioridade Alta (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: verificar na documentação e testar na primeira semana se a versão gratuita atende o projeto e recebe áudios, e ajustar o escopo do bot se houver limitação.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/63",
+      "created_at": "2026-12-02T02:06:52Z",
+      "updated_at": "2026-12-02T02:06:52Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 62,
+      "title": "[E2] Regras ainda não confirmadas pela equipe mudarem no meio do desenvolvimento",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nRegras ainda não confirmadas pela equipe mudarem no meio do desenvolvimento.\n\n### Causa e consequência\n\nAlguns valores foram sugeridos e ainda não confirmados, como os prazos de 24 horas, 48 horas, 15 dias e 90 dias e a lista de dados extras da RN12. Se mudarem depois de programados, geram retrabalho.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nSão poucos valores, e a equipe já os discutiu (30%). Uma mudança gera retrabalho (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nEvitar: confirmar os valores com a equipe antes de programar as regras e guardá-los em configuração, para que possam ser alterados sem mudar o código.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/62",
+      "created_at": "2026-12-02T02:06:48Z",
+      "updated_at": "2026-12-02T02:06:48Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 61,
+      "title": "[E2] Faltarem vagas e anunciantes reais para testar e apresentar o MVP",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nFaltarem vagas e anunciantes reais para testar e apresentar o MVP.\n\n### Causa e consequência\n\nAs empresas ainda não foram contatadas. Sem vagas reais, os testes e a apresentação dependem de dados inventados e não mostram o uso real do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA equipe ainda não conversou com empresas (50%). Dados de exemplo permitem testar e apresentar o sistema (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: preparar vagas de exemplo baseadas nos anúncios analisados na investigação e convidar um ou dois anunciantes conhecidos para cadastrar vagas reais.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/61",
+      "created_at": "2026-12-02T02:06:43Z",
+      "updated_at": "2026-12-02T02:06:43Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 60,
+      "title": "R5",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nAlgum membro da equipe pode ficar indisponível durante o desenvolvimento.\n\n### Causa e consequência\n\nConflitos de agenda com outras disciplinas, doenças ou imprevistos. As tarefas daquela pessoa podem ficar paradas ou sobrecarregar os outros, causando atrasos.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ um evento ocasional e as tarefas podem ser redistribuídas (30%), mas se alguém faltar em uma parte importante, o andamento do projeto fica comprometido (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir um responsável e um substituto para cada módulo, organizar as tarefas e manter reuniões curtas e regulares.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/60",
+      "created_at": "2026-12-02T02:06:40Z",
+      "updated_at": "2026-12-02T02:06:40Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
+    {
+      "number": 59,
+      "title": "[E2] Surgirem conflitos e código desorganizado no repositório, com seis pessoas trabalhando ao mesmo tempo",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nSurgirem conflitos e código desorganizado no repositório, com seis pessoas trabalhando ao mesmo tempo.\n\n### Causa e consequência\n\nOs integrantes têm níveis diferentes de experiência e vão alterar os mesmos arquivos. Conflitos e código fora do padrão geram retrabalho e podem quebrar funcionalidades prontas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nSão seis pessoas com níveis diferentes no mesmo código (50%). Gera retrabalho, mas pode ser corrigido (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: usar uma branch por tarefa, revisar o código antes de juntar à branch principal, adotar formatação automática e dividir as tarefas por partes do sistema.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/59",
+      "created_at": "2026-12-02T02:06:37Z",
+      "updated_at": "2026-12-02T02:06:37Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 58,
+      "title": "[E2] O site ficar lento em celulares simples e na internet móvel",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO site ficar lento em celulares simples e na internet móvel.\n\n### Causa e consequência\n\nParte do público usa celulares de entrada e internet 4G. Se as páginas passarem de 3 segundos para carregar (RNF05), os usuários podem desistir.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nFrameworks modernos geram páginas leves quando bem configurados (30%). Prejudica a experiência, mas não impede o uso (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: otimizar as imagens, carregar só o necessário em cada tela e testar em um celular simples com a internet limitada.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/58",
+      "created_at": "2026-12-02T02:06:32Z",
+      "updated_at": "2026-12-02T02:06:32Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 57,
+      "title": "[E2] As exigências da LGPD ficarem de fora por falta de tempo",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nAs exigências da LGPD ficarem de fora por falta de tempo.\n\n### Causa e consequência\n\nOs requisitos RNF07, RNF08 e RN26 pedem consentimento, criptografia e mascaramento dos dados extras e exclusão automática. Como não aparecem nas telas, podem ser deixados para depois e não serem feitos, expondo dados pessoais dos candidatos.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEssas exigências não aparecem para o usuário e costumam ser adiadas (50%). Tratar dados pessoais sem proteção é grave para o sistema (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: incluir o consentimento e a criptografia dos dados extras desde o primeiro modelo do banco de dados e tratá-los como critério de conclusão das funcionalidades de candidatura.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/57",
+      "created_at": "2026-12-02T02:06:27Z",
+      "updated_at": "2026-12-02T02:06:27Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 56,
+      "title": "[E2] O bot travar com respostas inesperadas ou quando a pessoa abandona a conversa no meio",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO bot travar com respostas inesperadas ou quando a pessoa abandona a conversa no meio.\n\n### Causa e consequência\n\nA conversa faz as perguntas uma a uma (RF23). Respostas fora do esperado ou conversas interrompidas podem deixar o bot preso em um passo ou gerar candidaturas incompletas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nAs pessoas respondem de formas variadas, e a maioria tem pouca familiaridade com chatbots (50%). O candidato pode recorrer ao formulário (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: guardar o passo de cada conversa, repetir a pergunta com exemplos quando a resposta não for entendida, oferecer as opções \"voltar\" e \"recomeçar\", encerrar conversas paradas depois de um tempo e indicar o link do formulário.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/56",
+      "created_at": "2026-12-02T02:06:22Z",
+      "updated_at": "2026-12-02T02:06:22Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 55,
       "title": "[E2] A busca de vagas por áudio exigir que o sistema entenda o pedido, e não apenas transcreva o áudio",
