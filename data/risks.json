@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:09:57.666Z",
-  "total": 76,
+  "updatedAt": "2026-12-02T03:20:45.960Z",
+  "total": 77,
   "issues": [
+    {
+      "number": 79,
+      "title": "R6",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nCandidatos e empresas podem acessar telas ou informações que não deveriam ver.\n\n### Causa e consequência\n\nO sistema tem dois tipos de usuário com permissões diferentes. Se essa separação não for bem implementada, um candidato pode acessar a área das empresas, ou uma empresa pode ver dados de candidatos de outras vagas. Isso expõe informações e quebra o fluxo da plataforma\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nNunca implementamos perfis de acesso diferentes e é fácil esquecer de proteger alguma tela (50%), e isso pode expor dados dos usuários (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir desde o início os perfis de acesso (candidato e empresa), validar a permissão no backend em toda rota importante e testar o acesso de cada perfil às telas da outra área.\n\n### Responsável pelo acompanhamento\n\nBackend e Frontend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/79",
+      "created_at": "2026-12-02T03:20:18Z",
+      "updated_at": "2026-12-02T03:20:18Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 78,
       "title": "[E2] Ninguém manter e moderar o sistema depois do fim da disciplina",
