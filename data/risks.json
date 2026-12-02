@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T03:20:45.960Z",
-  "total": 77,
+  "updatedAt": "2026-12-02T03:38:40.059Z",
+  "total": 78,
   "issues": [
+    {
+      "number": 80,
+      "title": "R7",
+      "body": "### Equipe\n\nE4\n\n### Risco (O que pode dar errado)\n\nOs vídeos dos cursos podem ficar indisponíveis ou ser removidos do YouTube.\n\n### Causa e consequência\n\nSe os cursos dependerem de vídeos hospedados fora da plataforma, um vídeo apagado, privado ou bloqueado deixa o módulo sem conteúdo e impede o candidato de concluir o curso.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nVídeos de terceiros podem sair do ar sem aviso, mas é pouco frequente (30%), e afeta só os módulos que usam esses vídeos (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nHospedar os vídeos dos cursos e os enviados pelas empresas em um canal do YouTube da própria plataforma, com os vídeos não listados, em vez de usar links de terceiros. Manter uma lista dos vídeos publicados e testar todos antes da apresentação.\n\n### Responsável pelo acompanhamento\n\nPO e Fullstack",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/80",
+      "created_at": "2026-12-02T03:38:23Z",
+      "updated_at": "2026-12-02T03:38:23Z",
+      "user": {
+        "login": "arthurfercdze"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 79,
       "title": "R6",
