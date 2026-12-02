@@ -1,8 +1,80 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:05:55.395Z",
-  "total": 47,
+  "updatedAt": "2026-12-02T02:06:29.638Z",
+  "total": 53,
   "issues": [
+    {
+      "number": 55,
+      "title": "[E2] A busca de vagas por áudio exigir que o sistema entenda o pedido, e não apenas transcreva o áudio",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA busca de vagas por áudio exigir que o sistema entenda o pedido, e não apenas transcreva o áudio.\n\n### Causa e consequência\n\nPelo RF17, um pedido como \"quero vaga de atendente sem experiência\" precisa ser convertido em filtros. Se o sistema não entender, a busca retorna vagas erradas ou nenhuma vaga.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nConverter texto livre em filtros é mais difícil do que transcrever (50%). A busca pelo site continua disponível (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: começar reconhecendo palavras-chave simples (área, experiência e tipo de contrato) e mostrar os filtros entendidos para o candidato confirmar antes da busca.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/55",
+      "created_at": "2026-12-02T02:06:17Z",
+      "updated_at": "2026-12-02T02:06:17Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 54,
+      "title": "[E2] Não conseguir ligar a conversa do WhatsApp à conta do candidato no site",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nNão conseguir ligar a conversa do WhatsApp à conta do candidato no site.\n\n### Causa e consequência\n\nPelo RF23, o bot precisa reconhecer o candidato e pular as perguntas que o perfil já responde. Se a ligação falhar, o candidato repete os dados ou a candidatura fica sem dono.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nExige relacionar o número do WhatsApp à conta, o que a equipe ainda não fez (50%). A candidatura pelo formulário continua funcionando (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: usar o número de telefone cadastrado como chave da ligação, confirmar a identidade com um código na primeira conversa e testar esse fluxo cedo.\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/54",
+      "created_at": "2026-12-02T02:06:12Z",
+      "updated_at": "2026-12-02T02:06:12Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 53,
+      "title": "[E2] O envio do código de confirmação do contato depender de um serviço pago ou cair no spam",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO envio do código de confirmação do contato depender de um serviço pago ou cair no spam.\n\n### Causa e consequência\n\nPela RN13, o anunciante só publica vagas depois de confirmar o contato. O envio por SMS costuma ser pago, e e-mails de serviços gratuitos podem cair no spam. Sem o código, nenhum anunciante publica vagas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nOs serviços gratuitos de envio têm limites, e a equipe ainda não escolheu um (50%). Sem a confirmação, a publicação de vagas, que é parte essencial do sistema, fica bloqueada (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: enviar o código pelo próprio WhatsApp do sistema (WAHA) ou por e-mail, testar a entrega em contas de vários provedores e manter a confirmação manual pelo administrador como alternativa.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/53",
+      "created_at": "2026-12-02T02:06:07Z",
+      "updated_at": "2026-12-02T02:06:07Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 52,
+      "title": "[E2] O fim de ano e outros compromissos dos integrantes reduzirem o tempo de desenvolvimento",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nO fim de ano e outros compromissos dos integrantes reduzirem o tempo de desenvolvimento.\n\n### Causa e consequência\n\nA entrega acontece perto das festas, quando há viagens, outras disciplinas e trabalho. Com menos horas disponíveis, as tarefas atrasam.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nParte da equipe pode ter menos tempo, mas a entrega é antes do Natal (30%). Menos tempo compromete a data de entrega (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: combinar no início a disponibilidade de cada integrante, distribuir as tarefas de acordo com ela e concentrar o trabalho nas duas primeiras semanas.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/52",
+      "created_at": "2026-12-02T02:06:02Z",
+      "updated_at": "2026-12-02T02:06:02Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 51,
+      "title": "[E2] Faltar tempo para testar e o sistema apresentar erros na apresentação",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nFaltar tempo para testar e o sistema apresentar erros na apresentação.\n\n### Causa e consequência\n\nCom o prazo curto, os testes costumam ser os primeiros a serem cortados. Erros não encontrados podem aparecer na apresentação e na avaliação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO prazo é curto e o escopo é grande (50%). Uma falha na apresentação compromete a entrega (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: reservar os últimos dias antes de 22/12 só para testes e correções, testar cada funcionalidade assim que ficar pronta e preparar um roteiro de apresentação com dados de teste.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/51",
+      "created_at": "2026-12-02T02:05:57Z",
+      "updated_at": "2026-12-02T02:05:57Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 50,
+      "title": "[E2] As regras automáticas do sistema falharem",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nAs regras automáticas do sistema falharem.\n\n### Causa e consequência\n\nO encerramento das vagas vencidas, o prazo de 48 horas para o anunciante confirmar a vaga, a suspensão após três denúncias e a exclusão de dados após 90 dias dependem de tarefas agendadas. Se falharem, vagas erradas ficam no ar ou dados ficam guardados além do prazo.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nSão tarefas simples, mas dependem de o servidor estar ligado no horário certo (30%). Geram vagas desatualizadas e retrabalho, mas podem ser corrigidas à mão (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: fazer as verificações também no momento do acesso (por exemplo, não mostrar vaga vencida mesmo que a tarefa não tenha rodado), registrar cada execução e testar as regras com datas simuladas.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/50",
+      "created_at": "2026-12-02T02:05:52Z",
+      "updated_at": "2026-12-02T02:05:52Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 49,
       "title": "[E2] As sugestões recebidas na validação do protótipo aumentarem o escopo",
