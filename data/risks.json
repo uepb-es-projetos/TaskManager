@@ -1,8 +1,44 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:07:47.736Z",
-  "total": 70,
+  "updatedAt": "2026-12-02T02:09:24.732Z",
+  "total": 73,
   "issues": [
+    {
+      "number": 75,
+      "title": "[E2] Os anunciantes não atualizarem a situação das candidaturas, e o candidato continuar sem retorno",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs anunciantes não atualizarem a situação das candidaturas, e o candidato continuar sem retorno.\n\n### Causa e consequência\n\nPelos RF26 e RF30, o candidato acompanha a situação da candidatura, mas quem a atualiza é o anunciante. A falta de retorno já era uma queixa na investigação e pode se repetir no sistema.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nAtualizar a situação exige esforço do anunciante (70%). O candidato fica sem resposta, mas a candidatura é enviada (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: lembrar o anunciante das candidaturas sem resposta, permitir atualizar várias de uma vez e encerrar as candidaturas pendentes quando a vaga terminar, mostrando isso ao candidato.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/75",
+      "created_at": "2026-12-02T02:09:18Z",
+      "updated_at": "2026-12-02T02:09:18Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 74,
+      "title": "[E2] Os candidatos não entenderem a diferença entre as formas de candidatura",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs candidatos não entenderem a diferença entre as formas de candidatura.\n\n### Causa e consequência\n\nO sistema oferece formulário, conversa e áudio para a mesma candidatura. Na validação do protótipo, um dos três participantes teve essa dúvida, o que pode gerar candidaturas repetidas ou abandono.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nA dúvida apareceu na validação (50%). Afeta só a orientação ao usuário (Baixo).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: explicar na tela da vaga que as três formas levam à mesma candidatura e mostrar um resumo antes da confirmação.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/74",
+      "created_at": "2026-12-02T02:09:13Z",
+      "updated_at": "2026-12-02T02:09:13Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 73,
+      "title": "[E2] Os candidatos não usarem a conversa e o áudio",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs candidatos não usarem a conversa e o áudio.\n\n### Causa e consequência\n\nNo questionário, 75,7% dos participantes disseram ter pouca ou nenhuma familiaridade com chatbots. O esforço de desenvolvimento dessas funcionalidades pode não trazer retorno.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nO questionário indica baixa familiaridade com chatbots (50%). O formulário do site cobre a candidatura (Baixo).\n\n### Ação preventiva / Resposta ao risco\n\nAceitar: manter o formulário como forma principal de candidatura e explicar no site, com exemplos, como usar a conversa e o áudio.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/73",
+      "created_at": "2026-12-02T02:09:08Z",
+      "updated_at": "2026-12-02T02:09:08Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 72,
       "title": "[E2] Pessoas com menor escolaridade não conseguirem usar o sistema",
