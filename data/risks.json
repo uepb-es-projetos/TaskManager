@@ -1,8 +1,104 @@
 {
   "repository": "uepb-es-projetos/TaskManager",
-  "updatedAt": "2026-12-02T02:07:05.100Z",
-  "total": 62,
+  "updatedAt": "2026-12-02T02:07:47.736Z",
+  "total": 70,
   "issues": [
+    {
+      "number": 72,
+      "title": "[E2] Pessoas com menor escolaridade não conseguirem usar o sistema",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nPessoas com menor escolaridade não conseguirem usar o sistema.\n\n### Causa e consequência\n\nA validação do protótipo teve só três participantes, nenhum com ensino fundamental. Textos difíceis ou telas confusas podem afastar parte do público.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO público com menor escolaridade não foi testado (50%). Afeta parte dos usuários, que ainda podem usar o áudio e a conversa (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: usar linguagem simples e ícones, testar o sistema com pessoas de menor escolaridade antes da entrega e manter o áudio como alternativa à escrita.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/72",
+      "created_at": "2026-12-02T02:07:36Z",
+      "updated_at": "2026-12-02T02:07:36Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 71,
+      "title": "[E2] Os candidatos não trocarem os grupos de WhatsApp pela plataforma",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs candidatos não trocarem os grupos de WhatsApp pela plataforma.\n\n### Causa e consequência\n\nO hábito de procurar vagas em grupos já existe, e os grupos analisados têm cerca de mil pessoas cada. Se os candidatos não usarem o sistema, os anunciantes também não terão motivo para usá-lo.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nMudar um hábito já estabelecido é difícil (50%). Sem candidatos, o sistema perde o sentido (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: divulgar as vagas do sistema nos próprios grupos, com link direto para cada vaga, e oferecer a candidatura pelo WhatsApp, canal que os candidatos já usam.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/71",
+      "created_at": "2026-12-02T02:07:31Z",
+      "updated_at": "2026-12-02T02:07:31Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 70,
+      "title": "[E2] Ocorrer vazamento ou uso indevido dos dados pessoais dos candidatos",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOcorrer vazamento ou uso indevido dos dados pessoais dos candidatos.\n\n### Causa e consequência\n\nO sistema guarda CPF, declaração de PcD, áudios e currículos. Uma falha de segurança ou um acesso indevido expõe esses dados, com consequências legais pela LGPD.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nA equipe pretende seguir boas práticas, e o volume de dados é pequeno (30%). Um vazamento causa danos aos candidatos e problemas legais (Muito Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: criptografar os dados extras, mascarar o CPF, apagar os áudios após a transcrição, limitar o acesso por perfil e apagar os dados nos prazos definidos.\n\n### Responsável pelo acompanhamento\n\nAlice Germano e Giovanni Costa (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/70",
+      "created_at": "2026-12-02T02:07:26Z",
+      "updated_at": "2026-12-02T02:07:26Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 69,
+      "title": "[E2] Vagas já preenchidas continuarem no ar",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nVagas já preenchidas continuarem no ar.\n\n### Causa e consequência\n\nOs anunciantes costumam não avisar quando a vaga é preenchida, e esse foi o terceiro problema mais citado no questionário (16,2%). Os candidatos perdem tempo com vagas que não existem mais.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nÉ um comportamento já observado na investigação (70%). O sistema prevê avisos e suspensão automática, o que reduz o efeito (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: encerrar a vaga automaticamente ao fim da validade, pedir confirmação ao anunciante quando candidatos avisarem que a vaga foi preenchida e suspender a vaga sem resposta em 48 horas.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/69",
+      "created_at": "2026-12-02T02:07:21Z",
+      "updated_at": "2026-12-02T02:07:21Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 68,
+      "title": "[E2] A equipe não conseguir revisar as vagas em até 24 horas",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nA equipe não conseguir revisar as vagas em até 24 horas.\n\n### Causa e consequência\n\nA revisão é manual e feita pelos próprios integrantes, que têm outras atividades. Vagas paradas em revisão atrasam a divulgação e desestimulam os anunciantes.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO volume inicial de vagas deve ser pequeno (30%). Atrasa a publicação, mas não impede o uso (Moderado).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: definir uma escala de revisão entre os integrantes, avisar os administradores quando houver vaga pendente e manter a publicação imediata para as empresas verificadas.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/68",
+      "created_at": "2026-12-02T02:07:16Z",
+      "updated_at": "2026-12-02T02:07:16Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 67,
+      "title": "[E2] Vagas falsas ou golpes serem publicados no sistema",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nVagas falsas ou golpes serem publicados no sistema.\n\n### Causa e consequência\n\nPessoas físicas podem publicar vagas, e na investigação apareceram anúncios com DDD de fora da Paraíba. Golpes publicados prejudicam os candidatos e a confiança no sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nGolpes com vagas falsas são comuns, e pessoas físicas podem anunciar (50%). Um golpe divulgado compromete a credibilidade do sistema (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: revisar todas as vagas de pessoa física antes da publicação, permitir denúncias, alertar os candidatos para nunca pagar por uma vaga e suspender anunciantes denunciados.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/67",
+      "created_at": "2026-12-02T02:07:11Z",
+      "updated_at": "2026-12-02T02:07:11Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 66,
+      "title": "[E2] Os anunciantes acharem o cadastro da vaga longo e desistirem, ou preencherem os campos obrigatórios de forma vaga (por exemplo, salário \"a combinar\")",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nOs anunciantes acharem o cadastro da vaga longo e desistirem, ou preencherem os campos obrigatórios de forma vaga (por exemplo, salário \"a combinar\").\n\n### Causa e consequência\n\nO sistema exige campos como salário, local e horário, que quase nunca aparecem nos anúncios atuais. O anunciante pode abandonar o cadastro ou preencher sem informação real, e as vagas continuam incompletas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nNenhum dos 23 anúncios analisados informava o valor do salário (50%). Sem informações padronizadas, o sistema não resolve o problema central (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: dividir o cadastro em passos curtos, oferecer listas de opções e faixas salariais em vez de texto livre e permitir salvar a vaga como rascunho.\n\n### Responsável pelo acompanhamento\n\nMariana Alves e Raimundo Nobrega (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/66",
+      "created_at": "2026-12-02T02:07:06Z",
+      "updated_at": "2026-12-02T02:07:06Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
+    {
+      "number": 65,
+      "title": "[E2] As empresas e as pessoas que contratam não aderirem à plataforma",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nAs empresas e as pessoas que contratam não aderirem à plataforma.\n\n### Causa e consequência\n\nAs empresas não foram investigadas, e quem contrata já divulga vagas em grupos de WhatsApp e no Instagram. Sem anunciantes, não há vagas, e o sistema não tem uso.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nO público que publica vagas não foi ouvido e já tem seus próprios canais (70%). Sem vagas, o sistema não cumpre seu objetivo (Muito Alto).\n\n### Ação preventiva / Resposta ao risco\n\nMitigar: conversar com empresas e anunciantes de Patos antes da entrega, tornar o cadastro de vagas rápido e divulgar o sistema nos mesmos grupos onde as vagas circulam.\n\n### Responsável pelo acompanhamento\n\nIsaque Batista e Pedro Ferreira (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager/issues/65",
+      "created_at": "2026-12-02T02:07:02Z",
+      "updated_at": "2026-12-02T02:07:02Z",
+      "user": {
+        "login": "Isaque1600"
+      },
+      "labels": []
+    },
     {
       "number": 64,
       "title": "[E2] A especificação técnica ficar diferente do sistema construído",
